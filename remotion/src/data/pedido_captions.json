@@ -1,0 +1,402 @@
+[
+{
+"text": "Lunes,",
+"startMs": 100,
+"endMs": 460,
+"timestampMs": 280,
+"confidence": null
+},
+{
+"text": " ocho",
+"startMs": 720,
+"endMs": 940,
+"timestampMs": 830,
+"confidence": null
+},
+{
+"text": " de",
+"startMs": 980,
+"endMs": 1040,
+"timestampMs": 1010,
+"confidence": null
+},
+{
+"text": " la",
+"startMs": 1060,
+"endMs": 1120,
+"timestampMs": 1090,
+"confidence": null
+},
+{
+"text": " mañana.",
+"startMs": 1180,
+"endMs": 1540,
+"timestampMs": 1360,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " El",
+"startMs": 1980,
+"endMs": 2040,
+"timestampMs": 2010,
+"confidence": null
+},
+{
+"text": " gerente",
+"startMs": 2100,
+"endMs": 2380,
+"timestampMs": 2240,
+"confidence": null
+},
+{
+"text": " de",
+"startMs": 2420,
+"endMs": 2480,
+"timestampMs": 2450,
+"confidence": null
+},
+{
+"text": " sucursal",
+"startMs": 2540,
+"endMs": 3040,
+"timestampMs": 2790,
+"confidence": null
+},
+{
+"text": " abre",
+"startMs": 3280,
+"endMs": 3440,
+"timestampMs": 3360,
+"confidence": null
+},
+{
+"text": " el",
+"startMs": 3480,
+"endMs": 3560,
+"timestampMs": 3520,
+"confidence": null
+},
+{
+"text": " Excel",
+"startMs": 3600,
+"endMs": 4000,
+"timestampMs": 3800,
+"confidence": null
+},
+{
+"text": " y",
+"startMs": 4540,
+"endMs": 4580,
+"timestampMs": 4560,
+"confidence": null
+},
+{
+"text": " adivina",
+"startMs": 4680,
+"endMs": 5140,
+"timestampMs": 4910,
+"confidence": null
+},
+{
+"text": " cuánto",
+"startMs": 5300,
+"endMs": 5680,
+"timestampMs": 5490,
+"confidence": null
+},
+{
+"text": " pedir.",
+"startMs": 5760,
+"endMs": 6060,
+"timestampMs": 5910,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Con",
+"startMs": 6500,
+"endMs": 6620,
+"timestampMs": 6560,
+"confidence": null
+},
+{
+"text": " Dyntec,",
+"startMs": 6680,
+"endMs": 7080,
+"timestampMs": 6880,
+"confidence": null
+},
+{
+"text": " el",
+"startMs": 7280,
+"endMs": 7340,
+"timestampMs": 7310,
+"confidence": null
+},
+{
+"text": " sistema",
+"startMs": 7400,
+"endMs": 7700,
+"timestampMs": 7550,
+"confidence": null
+},
+{
+"text": " revisa",
+"startMs": 7760,
+"endMs": 8100,
+"timestampMs": 7930,
+"confidence": null
+},
+{
+"text": " ventas,",
+"startMs": 8160,
+"endMs": 8580,
+"timestampMs": 8370,
+"confidence": null
+},
+{
+"text": " existencias",
+"startMs": 8740,
+"endMs": 9520,
+"timestampMs": 9130,
+"confidence": null
+},
+{
+"text": " y",
+"startMs": 9560,
+"endMs": 9600,
+"timestampMs": 9580,
+"confidence": null
+},
+{
+"text": " temporada,",
+"startMs": 9660,
+"endMs": 10140,
+"timestampMs": 9900,
+"confidence": null
+},
+{
+"text": " y",
+"startMs": 10540,
+"endMs": 10580,
+"timestampMs": 10560,
+"confidence": null
+},
+{
+"text": " te",
+"startMs": 10640,
+"endMs": 10720,
+"timestampMs": 10680,
+"confidence": null
+},
+{
+"text": " sugiere",
+"startMs": 10760,
+"endMs": 11060,
+"timestampMs": 10910,
+"confidence": null
+},
+{
+"text": " el",
+"startMs": 11100,
+"endMs": 11160,
+"timestampMs": 11130,
+"confidence": null
+},
+{
+"text": " pedido",
+"startMs": 11220,
+"endMs": 11540,
+"timestampMs": 11380,
+"confidence": null
+},
+{
+"text": " de",
+"startMs": 11600,
+"endMs": 11660,
+"timestampMs": 11630,
+"confidence": null
+},
+{
+"text": " cada",
+"startMs": 11780,
+"endMs": 11980,
+"timestampMs": 11880,
+"confidence": null
+},
+{
+"text": " sucursal.",
+"startMs": 12040,
+"endMs": 12520,
+"timestampMs": 12280,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Tú",
+"startMs": 12900,
+"endMs": 13000,
+"timestampMs": 12950,
+"confidence": null
+},
+{
+"text": " solo",
+"startMs": 13060,
+"endMs": 13260,
+"timestampMs": 13160,
+"confidence": null
+},
+{
+"text": " revisas",
+"startMs": 13300,
+"endMs": 13840,
+"timestampMs": 13570,
+"confidence": null
+},
+{
+"text": " y",
+"startMs": 14200,
+"endMs": 14240,
+"timestampMs": 14220,
+"confidence": null
+},
+{
+"text": " apruebas.",
+"startMs": 14300,
+"endMs": 14820,
+"timestampMs": 14560,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Un",
+"startMs": 15220,
+"endMs": 15300,
+"timestampMs": 15260,
+"confidence": null
+},
+{
+"text": " clic.",
+"startMs": 15360,
+"endMs": 15620,
+"timestampMs": 15490,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Menos",
+"startMs": 16079,
+"endMs": 16300,
+"timestampMs": 16190,
+"confidence": null
+},
+{
+"text": " faltantes,",
+"startMs": 16340,
+"endMs": 16960,
+"timestampMs": 16650,
+"confidence": null
+},
+{
+"text": " menos",
+"startMs": 17300,
+"endMs": 17560,
+"timestampMs": 17430,
+"confidence": null
+},
+{
+"text": " producto",
+"startMs": 17620,
+"endMs": 17980,
+"timestampMs": 17800,
+"confidence": null
+},
+{
+"text": " parado.",
+"startMs": 18060,
+"endMs": 18360,
+"timestampMs": 18210,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Agenda",
+"startMs": 18800,
+"endMs": 19100,
+"timestampMs": 18950,
+"confidence": null
+},
+{
+"text": " tu",
+"startMs": 19140,
+"endMs": 19220,
+"timestampMs": 19180,
+"confidence": null
+},
+{
+"text": " diagnóstico",
+"startMs": 19240,
+"endMs": 19800,
+"timestampMs": 19520,
+"confidence": null
+},
+{
+"text": " de",
+"startMs": 19840,
+"endMs": 19920,
+"timestampMs": 19880,
+"confidence": null
+},
+{
+"text": " treinta",
+"startMs": 20020,
+"endMs": 20320,
+"timestampMs": 20170,
+"confidence": null
+},
+{
+"text": " minutos",
+"startMs": 20380,
+"endMs": 20840,
+"timestampMs": 20610,
+"confidence": null
+},
+{
+"text": " sin",
+"startMs": 21080,
+"endMs": 21240,
+"timestampMs": 21160,
+"confidence": null
+},
+{
+"text": " costo.",
+"startMs": 21280,
+"endMs": 21620,
+"timestampMs": 21450,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Escríbenos",
+"startMs": 21980,
+"endMs": 22460,
+"timestampMs": 22220,
+"confidence": null
+},
+{
+"text": " por",
+"startMs": 22500,
+"endMs": 22600,
+"timestampMs": 22550,
+"confidence": null
+},
+{
+"text": " WhatsApp.",
+"startMs": 22640,
+"endMs": 23080,
+"timestampMs": 22860,
+"confidence": null,
+"pageBreakAfter": true
+}
+]

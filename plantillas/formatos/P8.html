@@ -1,0 +1,123 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../brand.css">
+<!-- P8 · Carrusel quiz "desliza para ver la respuesta". Fondo claro con tarjetas de pregunta; la respuesta
+     se revela en la lámina siguiente con la opción correcta marcada. 1080×1350 por lámina (.slide) -->
+<style>
+body{background:#999}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#fff;color:var(--ink);margin-bottom:20px}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(0,148,129,.16) 3px,transparent 3px);background-size:54px 54px}
+.qn{position:absolute;left:80px;top:80px;font-family:'Open Sauce One';font-weight:700;font-size:30px;letter-spacing:.16em;color:var(--teal)}
+.pg{position:absolute;right:80px;top:80px;font-size:28px;color:#9aa8a5}
+.q{position:absolute;left:80px;right:80px;top:170px;font-family:'Open Sauce One';font-size:72px;line-height:1.04;letter-spacing:-.03em}
+.opts{position:absolute;left:80px;right:80px;top:620px}
+.o{display:flex;align-items:center;gap:28px;height:130px;padding:0 34px;margin-bottom:22px;border-radius:24px;border:3px solid #dbe6e4;background:#fff;font-family:'Open Sauce One';font-weight:700;font-size:46px}
+.o b{flex:none;width:76px;height:76px;border-radius:38px;background:var(--dark);color:#fff;display:flex;align-items:center;justify-content:center;font-size:40px}
+.o.ok{background:var(--dark);border-color:var(--dark);color:#fff}
+.o.ok b{background:var(--teal)}
+.o.no{opacity:.28}
+.ans .opts{top:500px}
+.ans .why{bottom:130px}
+.hint{position:absolute;right:80px;bottom:70px;font-family:'Open Sauce One';font-weight:700;font-size:34px;color:var(--teal)}
+.why{position:absolute;left:80px;right:80px;bottom:150px;padding:30px 34px;border-radius:24px;background:var(--paper);font-size:38px;line-height:1.32}
+.why em{font-style:normal;font-weight:700;color:var(--teal)}
+.foot{position:absolute;left:80px;bottom:64px;display:flex;align-items:center;gap:14px;font-family:'Open Sauce One';font-weight:700;letter-spacing:.12em;font-size:26px}
+.foot img{height:44px}
+/* portada */
+.cover .big{position:absolute;left:70px;right:70px;top:250px;font-family:'Open Sauce One';font-size:128px;line-height:.95;letter-spacing:-.045em}
+.cover .big em{font-style:normal;color:var(--teal)}
+.cover .meta{position:absolute;left:80px;top:830px;display:flex;gap:16px}
+.cover .meta span{font-family:'Open Sauce One';font-weight:700;font-size:32px;padding:14px 26px;border-radius:14px;background:var(--paper)}
+.cover .meta span.t{background:var(--teal);color:#fff}
+.cover .qm{position:absolute;right:-40px;bottom:-140px;font-family:'Open Sauce One';font-weight:700;font-size:720px;line-height:1;color:transparent;-webkit-text-stroke:5px rgba(0,148,129,.2)}
+/* cierre teal */
+.end{background:var(--teal);color:#fff}
+.end .dots{background-image:radial-gradient(rgba(255,255,255,.18) 3px,transparent 3px)}
+.end h2{position:absolute;left:80px;right:80px;top:230px;font-size:96px;line-height:1.02;letter-spacing:-.035em}
+.end p{position:absolute;left:80px;right:80px;top:600px;font-size:44px;line-height:1.35}
+.end .wa{position:absolute;left:80px;top:860px;background:#fff;color:var(--ink);font-family:'Open Sauce One';font-weight:700;font-size:56px;padding:24px 44px;border-radius:999px}
+.end .url{position:absolute;left:86px;top:1010px;font-family:'Open Sauce One';font-weight:700;font-size:38px}
+.end .foot{color:#fff}
+</style></head><body>
+
+<div class="slide cover"><div class="dots"></div>
+  <div class="qn">QUIZ · 3 PREGUNTAS</div>
+  <div class="big">¿Cuánto <em>inventario</em> estás perdiendo?</div>
+  <div class="meta"><span class="t">Para negocios con sucursales</span><span>1 min</span></div>
+  <div class="qm">?</div>
+  <div class="foot"><img src="../assets/official/iso_color.png">DYNTEC</div>
+  <div class="hint">Desliza →</div>
+</div>
+
+<div class="slide"><div class="dots"></div>
+  <div class="qn">PREGUNTA 1</div><div class="pg">1/7</div>
+  <div class="q">Si cuentas inventario una vez al mes, ¿cuándo te enteras de un faltante?</div>
+  <div class="opts">
+    <div class="o"><b>A</b>El mismo día</div>
+    <div class="o"><b>B</b>A la semana</div>
+    <div class="o"><b>C</b>Hasta el siguiente conteo</div>
+  </div>
+  <div class="hint">Desliza para ver la respuesta →</div>
+</div>
+
+<div class="slide ans"><div class="dots"></div>
+  <div class="qn">RESPUESTA 1</div><div class="pg">2/7</div>
+  <div class="q" style="font-size:60px">Si cuentas inventario una vez al mes, ¿cuándo te enteras de un faltante?</div>
+  <div class="opts">
+    <div class="o no"><b>A</b>El mismo día</div>
+    <div class="o no"><b>B</b>A la semana</div>
+    <div class="o ok"><b>C</b>Hasta el siguiente conteo</div>
+  </div>
+  <div class="why">Con existencias <em>en línea</em>, cada venta y cada entrada se descuentan al momento. El faltante se ve hoy, no en 30 días.</div>
+</div>
+
+<div class="slide"><div class="dots"></div>
+  <div class="qn">PREGUNTA 2</div><div class="pg">3/7</div>
+  <div class="q">Una sucursal se queda sin producto y otra tiene de más. ¿Qué haces?</div>
+  <div class="opts">
+    <div class="o"><b>A</b>Le compro más al proveedor</div>
+    <div class="o"><b>B</b>Hago un traspaso entre tiendas</div>
+    <div class="o"><b>C</b>Espero a ver si se vende</div>
+  </div>
+  <div class="hint">Desliza para ver la respuesta →</div>
+</div>
+
+<div class="slide ans"><div class="dots"></div>
+  <div class="qn">RESPUESTA 2</div><div class="pg">4/7</div>
+  <div class="q" style="font-size:60px">Una sucursal se queda sin producto y otra tiene de más. ¿Qué haces?</div>
+  <div class="opts">
+    <div class="o no"><b>A</b>Le compro más al proveedor</div>
+    <div class="o ok"><b>B</b>Hago un traspaso entre tiendas</div>
+    <div class="o no"><b>C</b>Espero a ver si se vende</div>
+  </div>
+  <div class="why">Antes de comprar, mueve lo que ya tienes. Un sistema te dice <em>dónde sobra</em> y dónde falta.</div>
+</div>
+
+<div class="slide"><div class="dots"></div>
+  <div class="qn">PREGUNTA 3</div><div class="pg">5/7</div>
+  <div class="q">¿Cuántas versiones del inventario existen hoy en tu empresa?</div>
+  <div class="opts">
+    <div class="o"><b>A</b>Una sola</div>
+    <div class="o"><b>B</b>Una por sucursal</div>
+    <div class="o"><b>C</b>Ya perdí la cuenta</div>
+  </div>
+  <div class="hint">Desliza para ver la respuesta →</div>
+</div>
+
+<div class="slide ans"><div class="dots"></div>
+  <div class="qn">RESPUESTA 3</div><div class="pg">6/7</div>
+  <div class="q" style="font-size:60px">¿Cuántas versiones del inventario existen hoy en tu empresa?</div>
+  <div class="opts">
+    <div class="o ok"><b>A</b>Una sola</div>
+    <div class="o no"><b>B</b>Una por sucursal</div>
+    <div class="o no"><b>C</b>Ya perdí la cuenta</div>
+  </div>
+  <div class="why">La respuesta correcta es <em>una</em>. Si contestaste B o C, ya sabes por dónde empezar.</div>
+</div>
+
+<div class="slide end"><div class="dots"></div>
+  <h2>¿Cuántas acertaste?</h2>
+  <p>Cuéntanos en comentarios. Y si quieres ver tu inventario en línea, agenda un diagnóstico de 30 minutos sin costo.</p>
+  <div class="wa">WhatsApp 222 352 6054</div>
+  <div class="url">dyntec.com.mx</div>
+  <div class="foot"><img src="../assets/official/iso_blanco.png">DYNTEC</div>
+</div>
+</body></html>

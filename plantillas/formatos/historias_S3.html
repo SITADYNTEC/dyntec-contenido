@@ -1,0 +1,92 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../brand.css">
+<!-- Historias S3 Sucursales · 1080×1920 por historia (.story)
+     1) Apoyo martes (anuncia reel pedido sugerido) · teal · composición asimétrica con mini-UI
+     2) Apoyo jueves (anuncia reel checador QR) · claro · tipografía gigante tipo tablero de salidas
+     3) Manual: caja de preguntas sobre inventario · oscuro · hueco central para el sticker
+     4) Manual: "esto o esto" (encuesta) · dividida teal/claro · hueco central para el sticker -->
+<style>
+body{background:#888}
+.story{width:1080px;height:1920px;position:relative;overflow:hidden;margin-bottom:20px}
+.foot{position:absolute;left:80px;bottom:90px;display:flex;align-items:center;gap:14px;font-family:'Open Sauce One';font-weight:700;letter-spacing:.12em;font-size:28px}
+.foot img{height:50px}
+/* 1 */
+.s1{background:var(--teal);color:#fff}
+.s1 .k{position:absolute;left:80px;top:200px;font-family:'Open Sauce One';font-weight:700;font-size:34px;letter-spacing:.16em;padding:12px 24px;border-radius:12px;background:var(--dark)}
+.s1 h1{position:absolute;left:80px;right:80px;top:320px;font-size:128px;line-height:.95;letter-spacing:-.045em}
+.s1 h1 em{font-style:normal;color:var(--dark)}
+.s1 .ui{position:absolute;left:170px;right:50px;top:900px;border-radius:36px;background:#fff;color:var(--ink);padding:40px 44px;transform:rotate(-4deg);box-shadow:0 40px 80px rgba(0,0,0,.25)}
+.s1 .ui .t{font-family:'Open Sauce One';font-weight:700;font-size:44px;margin-bottom:20px}
+.s1 .ui .r{display:flex;justify-content:space-between;font-size:38px;padding:20px 0;border-bottom:2px solid #eef3f2}
+.s1 .ui .r b{font-family:'Open Sauce One';color:var(--teal)}
+.s1 .ui .btn{margin-top:30px;display:inline-block;background:var(--teal);color:#fff;font-family:'Open Sauce One';font-weight:700;font-size:38px;padding:20px 36px;border-radius:999px}
+.s1 .when{position:absolute;left:80px;top:1500px;font-family:'Open Sauce One';font-weight:700;font-size:60px}
+.s1 .when span{display:block;font-family:'Roboto';font-weight:500;font-size:38px;opacity:.85;margin-top:8px}
+/* 2 */
+.s2{background:var(--paper);color:var(--ink)}
+.s2 .row{position:absolute;left:60px;right:60px;display:flex;gap:12px}
+.s2 .row div{flex:1;height:200px;border-radius:14px;background:var(--dark);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Open Sauce One';font-weight:700;font-size:130px;position:relative}
+.s2 .row div:after{content:'';position:absolute;left:0;right:0;top:98px;height:4px;background:#0b1015}
+.s2 .row div.t{background:var(--teal)}
+.s2 .lbl{position:absolute;left:80px;top:240px;font-family:'Roboto';font-weight:700;font-size:36px;letter-spacing:.3em;color:var(--teal)}
+.s2 h2{position:absolute;left:80px;right:80px;top:1020px;font-size:96px;line-height:1;letter-spacing:-.04em}
+.s2 h2 em{font-style:normal;color:var(--teal)}
+.s2 .when{position:absolute;left:80px;top:1400px;padding:26px 40px;border-radius:24px;background:var(--dark);color:#fff;font-family:'Open Sauce One';font-weight:700;font-size:54px}
+/* 3 */
+.s3{background:var(--dark);color:#fff}
+.s3 .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px);background-size:120px 120px}
+.s3 h1{position:absolute;left:80px;right:80px;top:220px;font-size:112px;line-height:.98;letter-spacing:-.04em}
+.s3 h1 em{font-style:normal;color:var(--mint)}
+.s3 .hole{position:absolute;left:110px;right:110px;top:760px;height:460px;border:4px dashed rgba(90,195,183,.5);border-radius:40px;display:flex;align-items:center;justify-content:center;font-size:34px;color:rgba(255,255,255,.4)}
+.s3 .ex{position:absolute;left:80px;right:80px;top:1320px;font-size:40px;line-height:1.4;color:rgba(255,255,255,.8)}
+.s3 .ex b{color:var(--mint)}
+/* 4 */
+.s4{background:var(--paper);color:var(--ink)}
+.s4 .top{position:absolute;left:0;right:0;top:0;height:960px;background:var(--teal)}
+.s4 .a,.s4 .b{position:absolute;left:80px;right:80px;font-family:'Open Sauce One';font-weight:700;letter-spacing:-.04em;line-height:.95}
+.s4 .a{top:300px;font-size:130px;color:#fff}
+.s4 .b{top:1330px;font-size:130px}
+.s4 .b em{font-style:normal;color:var(--teal)}
+.s4 .k{position:absolute;left:80px;top:180px;font-family:'Roboto';font-weight:700;font-size:36px;letter-spacing:.3em;color:var(--dark)}
+.s4 .vs{position:absolute;left:50%;top:960px;transform:translate(-50%,-50%);width:200px;height:200px;border-radius:100px;background:var(--dark);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Open Sauce One';font-weight:700;font-size:64px}
+</style></head><body>
+
+<div class="story s1">
+  <div class="k">REEL NUEVO</div>
+  <h1>¿Tu pedido semanal sale de <em>adivinar</em>?</h1>
+  <div class="ui">
+    <div class="t">Pedido sugerido</div>
+    <div class="r"><span>Sucursal Centro</span><b>148</b></div>
+    <div class="r"><span>Sucursal Norte</span><b>96</b></div>
+    <div class="r"><span>Sucursal Sur</span><b>122</b></div>
+    <div class="btn">✓ Aprobar</div>
+  </div>
+  <div class="when">Míralo en el feed<span>Datos de ejemplo</span></div>
+  <div class="foot"><img src="../assets/official/iso_blanco.png">DYNTEC</div>
+</div>
+
+<div class="story s2">
+  <div class="lbl">HOY EN EL FEED</div>
+  <div class="row" style="top:360px"><div>C</div><div>H</div><div>E</div><div>C</div><div>A</div></div>
+  <div class="row" style="top:580px;left:254px;right:254px"><div>D</div><div>O</div><div>R</div></div>
+  <div class="row" style="top:800px;left:254px;right:254px"><div class="t">Q</div><div class="t">R</div></div>
+  <h2>Se acabó la lista de <em>entrada en papel.</em></h2>
+  <div class="when">Nuevo reel ↓</div>
+  <div class="foot"><img src="../assets/official/iso_color.png">DYNTEC</div>
+</div>
+
+<div class="story s3"><div class="grid"></div>
+  <h1>¿Qué te quita más tiempo del <em>inventario</em>?</h1>
+  <div class="hole"></div>
+  <div class="ex">Ejemplos: <b>contar a mano</b>, <b>cuadrar sucursales</b>, <b>saber qué pedir</b>… Te respondemos en historias.</div>
+  <div class="foot"><img src="../assets/official/iso_blanco.png">DYNTEC</div>
+</div>
+
+<div class="story s4">
+  <div class="top"></div>
+  <div class="k">ESTO O ESTO</div>
+  <div class="a">Conteo en papel</div>
+  <div class="vs">o</div>
+  <div class="b">Conteo en el <em>celular</em></div>
+  <div class="foot"><img src="../assets/official/iso_color.png">DYNTEC</div>
+</div>
+</body></html>

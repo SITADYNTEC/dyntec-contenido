@@ -1,0 +1,31 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../brand.css">
+<!-- P5 · Foto editorial IA a sangre + titular de plantilla (la IA no escribe texto). 1080×1350.
+     La foto ocupa la parte superior a sangre; panel de titular abajo. Cambia --foto y el recorte por semana. -->
+<style>
+body{background:#999}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--teal);color:#fff}
+.photo{position:absolute;left:0;top:0;width:1080px;height:820px;background:var(--foto) center/cover no-repeat;background-position:46% 40%}
+.photo:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,26,34,.0) 55%,rgba(0,148,129,.85) 100%)}
+.tag{position:absolute;left:70px;top:64px;font-family:'Open Sauce One';font-weight:700;font-size:28px;letter-spacing:.16em;padding:12px 24px;border-radius:10px;background:var(--dark)}
+.panel{position:absolute;left:0;right:0;top:770px;bottom:0;padding:0 70px}
+.panel h1{font-size:92px;line-height:.98;letter-spacing:-.04em}
+.panel h1 em{font-style:normal;color:var(--dark)}
+.panel p{margin-top:26px;font-size:38px;line-height:1.32;max-width:900px}
+.cta{position:absolute;left:70px;bottom:64px;display:flex;align-items:center;gap:18px;background:#fff;color:var(--ink);font-family:'Open Sauce One';font-weight:700;font-size:42px;padding:18px 34px;border-radius:999px}
+.iso{position:absolute;right:70px;bottom:44px;height:120px}
+.free{position:absolute;right:60px;top:130px;width:230px;height:230px;border-radius:115px;background:var(--dark);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Open Sauce One';font-weight:700;line-height:1;transform:rotate(-8deg);box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.free b{font-size:76px;color:var(--mint)}
+.free span{font-size:19px;letter-spacing:.04em;margin-top:6px}
+</style></head><body>
+<div class="slide" style="--foto:url('../../publicar/2026-11-30_semana3/ia/p5_gerente_sucursal.png')">
+  <div class="photo"></div>
+  <div class="tag">PARA CADENAS Y SUCURSALES</div>
+  <div class="free"><b>30</b><span>MIN · SIN COSTO</span></div>
+  <div class="panel">
+    <h1>Todas tus sucursales, <em>en una pantalla.</em></h1>
+    <p>Diagnóstico de 30 minutos sin costo: vemos pedidos, inventario y asistencia, y te decimos qué automatizar primero.</p>
+  </div>
+  <div class="cta">WhatsApp 222 352 6054</div>
+  <img class="iso" src="../assets/official/imago_blanco.png">
+</div>
+</body></html>
