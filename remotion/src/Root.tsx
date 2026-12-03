@@ -4,6 +4,8 @@ import { ReelSenales, SENALES_DURATION } from "./ReelSenales";
 import { ReelPedido, PEDIDO_DURATION } from "./ReelPedido";
 import { ReelChecador, CHECADOR_DURATION } from "./ReelChecador";
 import { ReelQuiz, QUIZ_DURATION } from "./ReelQuiz";
+import { ReelCopiloto, COPILOTO_DURATION } from "./ReelCopiloto";
+import { ReelNoche, NOCHE_DURATION } from "./ReelNoche";
 import "./brand";
 
 export const RemotionRoot: React.FC = () => {
@@ -14,6 +16,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="S3-R4-Pedido" component={ReelPedido} durationInFrames={PEDIDO_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="S3-R1-Checador" component={ReelChecador} durationInFrames={CHECADOR_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="S3-R8-Quiz" component={ReelQuiz} durationInFrames={QUIZ_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="S4-R6-Copiloto" component={ReelCopiloto} durationInFrames={COPILOTO_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="S4-R10-Noche" component={ReelNoche} durationInFrames={NOCHE_DURATION} fps={30} width={1080} height={1920} />
     </>
   );
 };

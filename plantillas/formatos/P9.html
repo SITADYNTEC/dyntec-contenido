@@ -1,0 +1,54 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../brand.css">
+<!-- P9 · Meme propio en 2 paneles ilustrados por IA (recraft) + lámina de salida. Fondo claro, collage tipo tira cómica. 1080×1350 (.slide)
+     Las ilustraciones van en publicar/<semana>/ia/; el texto siempre lo pone la plantilla. -->
+<style>
+body{background:#ccc}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#fff;color:var(--ink);margin-bottom:20px}
+/* 1 · meme */
+.m .strip{position:absolute;left:54px;right:54px;border:6px solid var(--dark);border-radius:6px;overflow:hidden;background:var(--paper)}
+.m .strip img{display:block;width:100%;height:100%;object-fit:cover}
+.m .p1{top:150px;height:520px;transform:rotate(-.6deg)}
+.m .p2{top:760px;height:520px;transform:rotate(.5deg)}
+.m .cap{position:absolute;z-index:2;background:var(--dark);color:#fff;font-family:'Open Sauce One';font-weight:700;padding:14px 24px;border-radius:4px;font-size:38px;letter-spacing:-.01em;line-height:1.15}
+.m .cap small{display:block;font-family:'Roboto';font-weight:500;font-size:30px;color:var(--mint);margin-top:2px}
+.m .c1{left:30px;top:96px;transform:rotate(-2deg)}
+.m .c2{left:30px;top:712px;transform:rotate(1.5deg)}
+.m .tag{position:absolute;right:54px;top:44px;font-family:'Roboto';font-weight:700;font-size:24px;letter-spacing:.3em;color:var(--teal)}
+.m .bub{position:absolute;right:72px;top:600px;z-index:3;background:#fff;border:5px solid var(--dark);border-radius:26px;padding:12px 22px;font-family:'Open Sauce One';font-weight:700;font-size:34px;transform:rotate(3deg)}
+.m .badge{position:absolute;right:70px;top:1206px;z-index:3;background:var(--teal);color:#fff;font-family:'Open Sauce One';font-weight:700;font-size:44px;padding:10px 26px;border-radius:999px;transform:rotate(-4deg);box-shadow:0 10px 0 var(--dark)}
+/* 2 · salida */
+.s{background:var(--paper)}
+.s .k{position:absolute;left:90px;top:110px;font-family:'Roboto';font-weight:700;font-size:28px;letter-spacing:.3em;color:var(--teal)}
+.s h2{position:absolute;left:90px;right:90px;top:170px;font-size:84px;line-height:1.02;letter-spacing:-.04em}
+.s h2 em{font-style:normal;color:var(--teal)}
+.s .chat{position:absolute;left:90px;right:90px;top:520px;display:flex;flex-direction:column;gap:22px}
+.s .in{align-self:flex-start;max-width:78%;background:#fff;border-radius:6px 30px 30px 30px;padding:22px 30px;font-size:34px;box-shadow:0 6px 18px rgba(18,26,34,.08)}
+.s .draft{align-self:flex-end;max-width:84%;background:#e2f4f1;border:3px dashed var(--teal);border-radius:30px 6px 30px 30px;padding:22px 30px;font-size:34px;line-height:1.3}
+.s .draft .l{font-family:'Roboto';font-weight:700;font-size:22px;letter-spacing:.2em;color:var(--teal);display:block;margin-bottom:8px}
+.s .send{align-self:flex-end;background:var(--teal);color:#fff;font-family:'Open Sauce One';font-weight:700;font-size:32px;padding:14px 30px;border-radius:999px}
+.s .bottom{position:absolute;left:90px;right:90px;bottom:70px;display:flex;justify-content:space-between;align-items:flex-end;font-size:30px;line-height:1.35}
+.s .bottom img{height:120px}
+.s .demo{position:absolute;right:90px;top:1110px;font-size:22px;color:#7b8a8f}
+</style></head><body>
+
+<div class="slide m">
+  <div class="tag">#LUNESREAL</div>
+  <div class="cap c1">Yo a las 9:00 a.m.<small>«Hoy sí contesto todos los WhatsApp»</small></div>
+  <div class="strip p1"><img src="../../publicar/2026-12-07_semana4/ia/p9_panel1.png"></div>
+  <div class="cap c2">Yo a las 6:00 p.m.</div>
+  <div class="strip p2"><img src="../../publicar/2026-12-07_semana4/ia/p9_panel2.png"></div>
+  <div class="badge">47 sin leer</div>
+</div>
+
+<div class="slide s">
+  <div class="k">LA SALIDA</div>
+  <h2>Que tu CRM te deje la respuesta <em>ya redactada.</em></h2>
+  <div class="chat">
+    <div class="in">Buenas, ¿tienen la silla ergonómica en negro? ¿Hacen envíos?</div>
+    <div class="draft"><span class="l">COPILOTO · BORRADOR</span>¡Hola! Sí, nos quedan 6 en negro. A Puebla llega en 2 días. ¿Te comparto el link de pago?</div>
+    <div class="send">Revisar y enviar ➜</div>
+  </div>
+  <div class="demo">Conversación de ejemplo</div>
+  <div class="bottom"><span>Lo ves funcionando antes de invertir.<br><b>Diagnóstico de 30 min sin costo</b><br>WhatsApp 222 352 6054</span><img src="../assets/official/imago_color.png"></div>
+</div>
+</body></html>

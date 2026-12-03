@@ -1,0 +1,440 @@
+[
+{
+"text": "Cuarenta",
+"startMs": 0,
+"endMs": 360,
+"timestampMs": 180,
+"confidence": null
+},
+{
+"text": " y",
+"startMs": 400,
+"endMs": 440,
+"timestampMs": 420,
+"confidence": null
+},
+{
+"text": " siete",
+"startMs": 480,
+"endMs": 640,
+"timestampMs": 560,
+"confidence": null
+},
+{
+"text": " mensajes",
+"startMs": 720,
+"endMs": 1200,
+"timestampMs": 960,
+"confidence": null
+},
+{
+"text": " sin",
+"startMs": 1280,
+"endMs": 1360,
+"timestampMs": 1320,
+"confidence": null
+},
+{
+"text": " leer.",
+"startMs": 1440,
+"endMs": 1960,
+"timestampMs": 1700,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " ¿Precio?",
+"startMs": 2160,
+"endMs": 2760,
+"timestampMs": 2460,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " ¿Tienen",
+"startMs": 2960,
+"endMs": 3200,
+"timestampMs": 3080,
+"confidence": null
+},
+{
+"text": " envío?",
+"startMs": 3280,
+"endMs": 3800,
+"timestampMs": 3540,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " ¿Siguen",
+"startMs": 4000,
+"endMs": 4240,
+"timestampMs": 4120,
+"confidence": null
+},
+{
+"text": " abiertos?",
+"startMs": 4320,
+"endMs": 4880,
+"timestampMs": 4600,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Y",
+"startMs": 5333,
+"endMs": 5360,
+"timestampMs": 5346,
+"confidence": null
+},
+{
+"text": " tú,",
+"startMs": 5520,
+"endMs": 5680,
+"timestampMs": 5600,
+"confidence": null
+},
+{
+"text": " contestando",
+"startMs": 6000,
+"endMs": 6720,
+"timestampMs": 6359,
+"confidence": null
+},
+{
+"text": " uno",
+"startMs": 6800,
+"endMs": 7040,
+"timestampMs": 6920,
+"confidence": null
+},
+{
+"text": " por",
+"startMs": 7120,
+"endMs": 7280,
+"timestampMs": 7200,
+"confidence": null
+},
+{
+"text": " uno.",
+"startMs": 7360,
+"endMs": 7600,
+"timestampMs": 7480,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Ahora",
+"startMs": 8080,
+"endMs": 8320,
+"timestampMs": 8200,
+"confidence": null
+},
+{
+"text": " entra",
+"startMs": 8400,
+"endMs": 8640,
+"timestampMs": 8520,
+"confidence": null
+},
+{
+"text": " el",
+"startMs": 8680,
+"endMs": 8720,
+"timestampMs": 8700,
+"confidence": null
+},
+{
+"text": " Copiloto",
+"startMs": 8800,
+"endMs": 9280,
+"timestampMs": 9040,
+"confidence": null
+},
+{
+"text": " de",
+"startMs": 9320,
+"endMs": 9360,
+"timestampMs": 9340,
+"confidence": null
+},
+{
+"text": " tu",
+"startMs": 9520,
+"endMs": 9600,
+"timestampMs": 9559,
+"confidence": null
+},
+{
+"text": " CRM.",
+"startMs": 9680,
+"endMs": 10400,
+"timestampMs": 10040,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Lee",
+"startMs": 10907,
+"endMs": 10960,
+"timestampMs": 10933,
+"confidence": null
+},
+{
+"text": " la",
+"startMs": 11000,
+"endMs": 11040,
+"timestampMs": 11020,
+"confidence": null
+},
+{
+"text": " conversación,",
+"startMs": 11120,
+"endMs": 12080,
+"timestampMs": 11600,
+"confidence": null
+},
+{
+"text": " revisa",
+"startMs": 12160,
+"endMs": 12480,
+"timestampMs": 12320,
+"confidence": null
+},
+{
+"text": " el",
+"startMs": 12520,
+"endMs": 12560,
+"timestampMs": 12540,
+"confidence": null
+},
+{
+"text": " historial",
+"startMs": 12680,
+"endMs": 12880,
+"timestampMs": 12780,
+"confidence": null
+},
+{
+"text": " del",
+"startMs": 12960,
+"endMs": 13040,
+"timestampMs": 13000,
+"confidence": null
+},
+{
+"text": " cliente",
+"startMs": 13120,
+"endMs": 13520,
+"timestampMs": 13320,
+"confidence": null
+},
+{
+"text": " y",
+"startMs": 13600,
+"endMs": 13680,
+"timestampMs": 13640,
+"confidence": null
+},
+{
+"text": " lo",
+"startMs": 13720,
+"endMs": 13760,
+"timestampMs": 13740,
+"confidence": null
+},
+{
+"text": " que",
+"startMs": 13840,
+"endMs": 13920,
+"timestampMs": 13879,
+"confidence": null
+},
+{
+"text": " hay",
+"startMs": 14000,
+"endMs": 14080,
+"timestampMs": 14040,
+"confidence": null
+},
+{
+"text": " en",
+"startMs": 14120,
+"endMs": 14160,
+"timestampMs": 14140,
+"confidence": null
+},
+{
+"text": " inventario…",
+"startMs": 14240,
+"endMs": 15120,
+"timestampMs": 14680,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " y",
+"startMs": 15160,
+"endMs": 15200,
+"timestampMs": 15180,
+"confidence": null
+},
+{
+"text": " te",
+"startMs": 15280,
+"endMs": 15360,
+"timestampMs": 15320,
+"confidence": null
+},
+{
+"text": " deja",
+"startMs": 15400,
+"endMs": 15600,
+"timestampMs": 15500,
+"confidence": null
+},
+{
+"text": " la",
+"startMs": 15640,
+"endMs": 15680,
+"timestampMs": 15660,
+"confidence": null
+},
+{
+"text": " respuesta",
+"startMs": 15760,
+"endMs": 16160,
+"timestampMs": 15960,
+"confidence": null
+},
+{
+"text": " redactada.",
+"startMs": 16239,
+"endMs": 16960,
+"timestampMs": 16600,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Tú",
+"startMs": 17173,
+"endMs": 17240,
+"timestampMs": 17206,
+"confidence": null
+},
+{
+"text": " la",
+"startMs": 17280,
+"endMs": 17360,
+"timestampMs": 17320,
+"confidence": null
+},
+{
+"text": " revisas,",
+"startMs": 17440,
+"endMs": 18040,
+"timestampMs": 17740,
+"confidence": null
+},
+{
+"text": " y",
+"startMs": 18160,
+"endMs": 18240,
+"timestampMs": 18200,
+"confidence": null
+},
+{
+"text": " la",
+"startMs": 18280,
+"endMs": 18320,
+"timestampMs": 18300,
+"confidence": null
+},
+{
+"text": " envías.",
+"startMs": 18400,
+"endMs": 18960,
+"timestampMs": 18680,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Tu",
+"startMs": 19173,
+"endMs": 19200,
+"timestampMs": 19186,
+"confidence": null
+},
+{
+"text": " WhatsApp,",
+"startMs": 19280,
+"endMs": 20000,
+"timestampMs": 19640,
+"confidence": null
+},
+{
+"text": " en",
+"startMs": 20040,
+"endMs": 20080,
+"timestampMs": 20060,
+"confidence": null
+},
+{
+"text": " automático.",
+"startMs": 20160,
+"endMs": 21120,
+"timestampMs": 20640,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Escríbenos",
+"startMs": 21160,
+"endMs": 21760,
+"timestampMs": 21460,
+"confidence": null
+},
+{
+"text": " y",
+"startMs": 21840,
+"endMs": 21880,
+"timestampMs": 21860,
+"confidence": null
+},
+{
+"text": " agenda",
+"startMs": 21920,
+"endMs": 22240,
+"timestampMs": 22080,
+"confidence": null
+},
+{
+"text": " tu",
+"startMs": 22320,
+"endMs": 22400,
+"timestampMs": 22360,
+"confidence": null
+},
+{
+"text": " diagnóstico",
+"startMs": 22440,
+"endMs": 23040,
+"timestampMs": 22740,
+"confidence": null
+},
+{
+"text": " sin",
+"startMs": 23120,
+"endMs": 23280,
+"timestampMs": 23200,
+"confidence": null
+},
+{
+"text": " costo.",
+"startMs": 23360,
+"endMs": 24000,
+"timestampMs": 23680,
+"confidence": null,
+"pageBreakAfter": true
+}
+]
