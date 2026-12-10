@@ -1,0 +1,533 @@
+[
+{
+"text": "Tres",
+"startMs": 0,
+"endMs": 240,
+"timestampMs": 120,
+"confidence": null
+},
+{
+"text": " formas",
+"startMs": 320,
+"endMs": 640,
+"timestampMs": 480,
+"confidence": null
+},
+{
+"text": " de",
+"startMs": 680,
+"endMs": 720,
+"timestampMs": 700,
+"confidence": null
+},
+{
+"text": " cobrar",
+"startMs": 800,
+"endMs": 1040,
+"timestampMs": 920,
+"confidence": null
+},
+{
+"text": " en",
+"startMs": 1120,
+"endMs": 1200,
+"timestampMs": 1160,
+"confidence": null
+},
+{
+"text": " línea",
+"startMs": 1280,
+"endMs": 1520,
+"timestampMs": 1400,
+"confidence": null
+},
+{
+"text": " que",
+"startMs": 1600,
+"endMs": 1680,
+"timestampMs": 1640,
+"confidence": null
+},
+{
+"text": " tus",
+"startMs": 1760,
+"endMs": 1920,
+"timestampMs": 1840,
+"confidence": null
+},
+{
+"text": " clientes",
+"startMs": 2000,
+"endMs": 2480,
+"timestampMs": 2240,
+"confidence": null
+},
+{
+"text": " ya",
+"startMs": 2640,
+"endMs": 2800,
+"timestampMs": 2720,
+"confidence": null
+},
+{
+"text": " usan",
+"startMs": 2880,
+"endMs": 3680,
+"timestampMs": 3280,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Número",
+"startMs": 3760,
+"endMs": 4000,
+"timestampMs": 3880,
+"confidence": null
+},
+{
+"text": " tres:",
+"startMs": 4080,
+"endMs": 4800,
+"timestampMs": 4440,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " SPEI.",
+"startMs": 4880,
+"endMs": 5360,
+"timestampMs": 5120,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Transferencia",
+"startMs": 5680,
+"endMs": 6320,
+"timestampMs": 6000,
+"confidence": null
+},
+{
+"text": " directa",
+"startMs": 6480,
+"endMs": 6680,
+"timestampMs": 6580,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 6720,
+"endMs": 6760,
+"timestampMs": 6740,
+"confidence": null
+},
+{
+"text": " tu",
+"startMs": 6800,
+"endMs": 6880,
+"timestampMs": 6840,
+"confidence": null
+},
+{
+"text": " cuenta,",
+"startMs": 6960,
+"endMs": 7520,
+"timestampMs": 7240,
+"confidence": null
+},
+{
+"text": " y",
+"startMs": 7560,
+"endMs": 7600,
+"timestampMs": 7580,
+"confidence": null
+},
+{
+"text": " el",
+"startMs": 7640,
+"endMs": 7680,
+"timestampMs": 7660,
+"confidence": null
+},
+{
+"text": " pedido",
+"startMs": 7760,
+"endMs": 8080,
+"timestampMs": 7920,
+"confidence": null
+},
+{
+"text": " se",
+"startMs": 8240,
+"endMs": 8320,
+"timestampMs": 8280,
+"confidence": null
+},
+{
+"text": " confirma",
+"startMs": 8400,
+"endMs": 8880,
+"timestampMs": 8640,
+"confidence": null
+},
+{
+"text": " en",
+"startMs": 8920,
+"endMs": 8960,
+"timestampMs": 8940,
+"confidence": null
+},
+{
+"text": " cuanto",
+"startMs": 9040,
+"endMs": 9280,
+"timestampMs": 9160,
+"confidence": null
+},
+{
+"text": " llega",
+"startMs": 9360,
+"endMs": 10080,
+"timestampMs": 9720,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Número",
+"startMs": 10160,
+"endMs": 10400,
+"timestampMs": 10280,
+"confidence": null
+},
+{
+"text": " dos:",
+"startMs": 10480,
+"endMs": 11120,
+"timestampMs": 10800,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " OXXO.",
+"startMs": 11200,
+"endMs": 11600,
+"timestampMs": 11400,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Para",
+"startMs": 11920,
+"endMs": 12080,
+"timestampMs": 12000,
+"confidence": null
+},
+{
+"text": " quien",
+"startMs": 12160,
+"endMs": 12320,
+"timestampMs": 12240,
+"confidence": null
+},
+{
+"text": " no",
+"startMs": 12400,
+"endMs": 12480,
+"timestampMs": 12440,
+"confidence": null
+},
+{
+"text": " tiene",
+"startMs": 12560,
+"endMs": 12720,
+"timestampMs": 12640,
+"confidence": null
+},
+{
+"text": " tarjeta:",
+"startMs": 12800,
+"endMs": 13600,
+"timestampMs": 13200,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " genera",
+"startMs": 13720,
+"endMs": 13920,
+"timestampMs": 13820,
+"confidence": null
+},
+{
+"text": " su",
+"startMs": 14000,
+"endMs": 14080,
+"timestampMs": 14040,
+"confidence": null
+},
+{
+"text": " ficha",
+"startMs": 14120,
+"endMs": 14400,
+"timestampMs": 14260,
+"confidence": null
+},
+{
+"text": " y",
+"startMs": 14560,
+"endMs": 14640,
+"timestampMs": 14600,
+"confidence": null
+},
+{
+"text": " paga",
+"startMs": 14800,
+"endMs": 14960,
+"timestampMs": 14880,
+"confidence": null
+},
+{
+"text": " en",
+"startMs": 15000,
+"endMs": 15040,
+"timestampMs": 15020,
+"confidence": null
+},
+{
+"text": " efectivo",
+"startMs": 15120,
+"endMs": 16000,
+"timestampMs": 15560,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Número",
+"startMs": 16080,
+"endMs": 16320,
+"timestampMs": 16200,
+"confidence": null
+},
+{
+"text": " uno:",
+"startMs": 16400,
+"endMs": 16960,
+"timestampMs": 16680,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " tarjeta.",
+"startMs": 17080,
+"endMs": 17600,
+"timestampMs": 17340,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Crédito",
+"startMs": 17920,
+"endMs": 18400,
+"timestampMs": 18160,
+"confidence": null
+},
+{
+"text": " o",
+"startMs": 18480,
+"endMs": 18560,
+"timestampMs": 18520,
+"confidence": null
+},
+{
+"text": " débito,",
+"startMs": 18640,
+"endMs": 19200,
+"timestampMs": 18920,
+"confidence": null
+},
+{
+"text": " en",
+"startMs": 19280,
+"endMs": 19360,
+"timestampMs": 19320,
+"confidence": null
+},
+{
+"text": " segundos",
+"startMs": 19440,
+"endMs": 20480,
+"timestampMs": 19960,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Las",
+"startMs": 20560,
+"endMs": 20640,
+"timestampMs": 20600,
+"confidence": null
+},
+{
+"text": " tres,",
+"startMs": 20720,
+"endMs": 21120,
+"timestampMs": 20920,
+"confidence": null
+},
+{
+"text": " en",
+"startMs": 21160,
+"endMs": 21200,
+"timestampMs": 21180,
+"confidence": null
+},
+{
+"text": " tu",
+"startMs": 21280,
+"endMs": 21360,
+"timestampMs": 21320,
+"confidence": null
+},
+{
+"text": " tienda",
+"startMs": 21440,
+"endMs": 21680,
+"timestampMs": 21560,
+"confidence": null
+},
+{
+"text": " en",
+"startMs": 21720,
+"endMs": 21760,
+"timestampMs": 21740,
+"confidence": null
+},
+{
+"text": " línea,",
+"startMs": 21840,
+"endMs": 22240,
+"timestampMs": 22040,
+"confidence": null
+},
+{
+"text": " con",
+"startMs": 22320,
+"endMs": 22400,
+"timestampMs": 22360,
+"confidence": null
+},
+{
+"text": " cada",
+"startMs": 22560,
+"endMs": 22720,
+"timestampMs": 22640,
+"confidence": null
+},
+{
+"text": " pedido",
+"startMs": 22800,
+"endMs": 23120,
+"timestampMs": 22960,
+"confidence": null
+},
+{
+"text": " conectado",
+"startMs": 23200,
+"endMs": 23600,
+"timestampMs": 23400,
+"confidence": null
+},
+{
+"text": " a",
+"startMs": 23640,
+"endMs": 23680,
+"timestampMs": 23660,
+"confidence": null
+},
+{
+"text": " tu",
+"startMs": 23760,
+"endMs": 23800,
+"timestampMs": 23780,
+"confidence": null
+},
+{
+"text": " inventario",
+"startMs": 23840,
+"endMs": 24800,
+"timestampMs": 24320,
+"confidence": null,
+"pageBreakAfter": true
+},
+{
+"text": " Escríbenos,",
+"startMs": 24840,
+"endMs": 25600,
+"timestampMs": 25220,
+"confidence": null
+},
+{
+"text": " y",
+"startMs": 25640,
+"endMs": 25680,
+"timestampMs": 25660,
+"confidence": null
+},
+{
+"text": " lo",
+"startMs": 25720,
+"endMs": 25760,
+"timestampMs": 25740,
+"confidence": null
+},
+{
+"text": " ves",
+"startMs": 25840,
+"endMs": 25920,
+"timestampMs": 25880,
+"confidence": null
+},
+{
+"text": " funcionando",
+"startMs": 26000,
+"endMs": 26640,
+"timestampMs": 26320,
+"confidence": null
+},
+{
+"text": " antes",
+"startMs": 26720,
+"endMs": 27040,
+"timestampMs": 26880,
+"confidence": null
+},
+{
+"text": " de",
+"startMs": 27080,
+"endMs": 27120,
+"timestampMs": 27100,
+"confidence": null
+},
+{
+"text": " invertir",
+"startMs": 27280,
+"endMs": 27520,
+"timestampMs": 27400,
+"confidence": null
+},
+{
+"text": " en",
+"startMs": 27600,
+"endMs": 27680,
+"timestampMs": 27640,
+"confidence": null
+},
+{
+"text": " todo.",
+"startMs": 27800,
+"endMs": 28240,
+"timestampMs": 28020,
+"confidence": null,
+"pageBreakAfter": true
+}
+]

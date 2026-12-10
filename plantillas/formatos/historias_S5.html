@@ -1,0 +1,78 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../brand.css">
+<!-- Historias S5 Vender en línea · 1080×1920 por historia (.story)
+     1) Apoyo martes 18:00 (anuncia reel "Misma tienda, dos formas de vender") · pantalla dividida con barra y asa: foto nocturna / teal
+     2) Apoyo jueves 18:00 (anuncia reel "3 formas de cobrar en línea") · oscuro · "3" gigante en contorno + fichas apiladas
+     3) Manual: encuesta "¿Ya vendes en línea?" · claro con retícula de puntos · hueco al centro para el sticker de encuesta
+     4) Manual: "esto o esto" "¿Cómo prefieres cobrar?" Tarjeta / Efectivo · mitades blanco y menta en diagonal · hueco para sticker -->
+<style>
+body{background:#888}
+.story{width:1080px;height:1920px;position:relative;overflow:hidden;margin-bottom:20px}
+.foot{position:absolute;left:80px;bottom:90px;display:flex;align-items:center;gap:14px;font-family:'Open Sauce One';font-weight:700;letter-spacing:.12em;font-size:28px}
+.foot img{height:50px}
+/* 1 split */
+.s1{background:var(--teal);color:#fff}
+.s1 .night{position:absolute;left:0;top:0;width:560px;height:1920px;background:url('../../publicar/2026-12-14_semana5/ia/r3_tienda_noche.png') 52% center/cover;filter:saturate(.85)}
+.s1 .night:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,26,34,.6),rgba(18,26,34,.1) 40%,rgba(18,26,34,.75))}
+.s1 .bar{position:absolute;left:556px;top:0;width:8px;height:1920px;background:#fff;box-shadow:0 0 20px rgba(0,0,0,.4)}
+.s1 .knob{position:absolute;left:508px;top:908px;width:104px;height:104px;border-radius:52px;background:#fff;display:flex;align-items:center;justify-content:center;gap:12px;box-shadow:0 8px 28px rgba(0,0,0,.35)}
+.s1 .knob i{width:0;height:0;border-top:13px solid transparent;border-bottom:13px solid transparent}
+.s1 .l1{position:absolute;left:60px;top:240px;font-family:'Open Sauce One';font-weight:700;font-size:44px;color:#e46a5e;border:5px solid #e46a5e;border-radius:12px;padding:8px 20px}
+.s1 .l2{position:absolute;left:620px;top:240px;font-family:'Open Sauce One';font-weight:700;font-size:44px;background:#fff;color:var(--teal);border-radius:12px;padding:12px 22px}
+.s1 h1{position:absolute;left:60px;right:60px;top:1150px;font-size:104px;line-height:.98;letter-spacing:-.045em;background:var(--dark);padding:40px 44px;border-radius:30px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.s1 .when{position:absolute;left:60px;top:1600px;background:#fff;color:var(--teal);font-family:'Open Sauce One';font-weight:700;font-size:46px;padding:20px 34px;border-radius:18px}
+/* 2 oscuro */
+.s2{background:var(--dark);color:#fff}
+.s2 .n{position:absolute;right:-60px;top:60px;font-family:'Open Sauce One';font-weight:700;font-size:1100px;line-height:.9;color:transparent;-webkit-text-stroke:6px var(--mint)}
+.s2 .chips{position:absolute;left:80px;top:300px;display:flex;flex-direction:column;gap:22px}
+.s2 .chips div{font-family:'Open Sauce One';font-weight:700;font-size:64px;padding:22px 40px;border-radius:24px;width:max-content}
+.s2 h2{position:absolute;left:80px;right:80px;top:1180px;font-size:92px;line-height:1.02;letter-spacing:-.035em}
+.s2 h2 em{font-style:normal;color:var(--mint)}
+.s2 .when{position:absolute;left:80px;top:1530px;font-family:'Roboto';font-weight:500;font-size:40px;color:rgba(255,255,255,.75)}
+/* 3 encuesta */
+.s3{background:var(--paper);color:var(--ink)}
+.s3 .dots{position:absolute;inset:0;background-image:radial-gradient(rgba(0,148,129,.16) 3px,transparent 3.5px);background-size:54px 54px}
+.s3 .k{position:absolute;left:80px;top:220px;font-family:'Roboto';font-weight:700;font-size:34px;letter-spacing:.3em;color:var(--teal)}
+.s3 h1{position:absolute;left:80px;right:80px;top:290px;font-size:150px;line-height:.92;letter-spacing:-.055em}
+.s3 h1 em{font-style:normal;color:var(--teal)}
+.s3 .hole{position:absolute;left:140px;right:140px;top:860px;height:380px;border:5px dashed rgba(0,148,129,.45);border-radius:40px;display:flex;align-items:center;justify-content:center;font-size:30px;color:rgba(0,148,129,.6)}
+.s3 .sub{position:absolute;left:80px;right:80px;top:1340px;font-size:46px;line-height:1.3}
+/* 4 esto o esto */
+.s4{background:#fff;color:var(--ink)}
+.s4 .half{position:absolute;left:0;right:0;top:960px;bottom:0;background:var(--mint);clip-path:polygon(0 12%,100% 0,100% 100%,0 100%)}
+.s4 h1{position:absolute;left:80px;right:80px;top:200px;font-size:110px;line-height:.98;letter-spacing:-.045em}
+.s4 .a{position:absolute;left:80px;top:540px;font-family:'Open Sauce One';font-weight:700;font-size:120px;letter-spacing:-.04em}
+.s4 .a small,.s4 .b small{display:block;font-family:'Roboto';font-weight:500;font-size:38px;letter-spacing:0;color:#4a5856}
+.s4 .o{position:absolute;left:0;right:0;top:880px;text-align:center;font-family:'Open Sauce One';font-weight:700;font-size:60px;color:var(--teal)}
+.s4 .b{position:absolute;right:80px;top:1360px;text-align:right;font-family:'Open Sauce One';font-weight:700;font-size:120px;letter-spacing:-.04em;color:var(--dark)}
+.s4 .b small{color:var(--dark)}
+.s4 .hole{position:absolute;left:200px;right:200px;top:1100px;height:200px;border:5px dashed rgba(18,26,34,.35);border-radius:30px;display:flex;align-items:center;justify-content:center;font-size:28px;color:rgba(18,26,34,.5)}
+</style></head><body>
+
+<div class="story s1"><div class="night"></div><div class="bar"></div>
+  <div class="knob"><i style="border-right:18px solid var(--teal)"></i><i style="border-left:18px solid var(--teal)"></i></div>
+  <div class="l1">CERRADO</div><div class="l2">EN LÍNEA</div>
+  <h1>Misma tienda. Dos formas de vender.</h1>
+  <div class="when">Nuevo reel hoy →</div>
+  <div class="foot"><img src="../assets/official/iso_blanco.png">DYNTEC</div></div>
+
+<div class="story s2"><div class="n">3</div>
+  <div class="chips"><div style="background:var(--teal)">SPEI</div><div style="background:#fff;color:var(--ink);margin-left:50px">OXXO</div><div style="background:var(--mint);color:var(--dark);margin-left:100px">TARJETA</div></div>
+  <h2>3 formas de cobrar en línea <em>que tus clientes ya usan</em>.</h2>
+  <div class="when">Míralo en el reel de hoy →</div>
+  <div class="foot"><img src="../assets/official/iso_blanco.png">DYNTEC</div></div>
+
+<div class="story s3"><div class="dots"></div>
+  <div class="k">ENCUESTA</div>
+  <h1>¿Ya vendes <em>en línea</em>?</h1>
+  <div class="hole"></div>
+  <div class="sub">Responde y te contamos cómo empezar sin complicarte.</div>
+  <div class="foot"><img src="../assets/official/iso_color.png">DYNTEC</div></div>
+
+<div class="story s4"><div class="half"></div>
+  <h1>¿Cómo prefieres cobrar?</h1>
+  <div class="a">Tarjeta<small>Rápido y sin cambio</small></div>
+  <div class="o">— o —</div>
+  <div class="hole"></div>
+  <div class="b">Efectivo<small>En mostrador u OXXO</small></div>
+  <div class="foot" style="color:var(--dark)"><img src="../assets/official/iso_color.png">DYNTEC</div></div>
+</body></html>

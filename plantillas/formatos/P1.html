@@ -1,0 +1,112 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../brand.css">
+<!-- P1 · Carrusel educativo OSCURO — "Galería de sitios" (S5, 2026-12-14). Sin ola: composición asimétrica,
+     mockups de navegador/celular inclinados con retícula técnica. Sitios de ejemplo con nombres genéricos ("Tu …").
+     1080×1350 por lámina (.slide) -->
+<style>
+body{background:#666}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--dark);color:#fff;margin-bottom:20px}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(90,195,183,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(90,195,183,.07) 2px,transparent 2px);background-size:60px 60px}
+.k{position:absolute;left:80px;top:80px;font-family:'Roboto';font-weight:700;font-size:28px;letter-spacing:.28em;color:var(--mint)}
+.pg{position:absolute;right:80px;top:80px;font-family:'Roboto';font-weight:500;font-size:28px;color:rgba(255,255,255,.45)}
+.foot{position:absolute;left:80px;bottom:60px;display:flex;align-items:center;gap:14px;font-family:'Open Sauce One';font-weight:700;letter-spacing:.12em;font-size:26px}
+.foot img{height:44px}
+.note{position:absolute;right:80px;bottom:66px;font-size:24px;color:rgba(255,255,255,.5)}
+/* portada */
+.cover h1{position:absolute;left:80px;right:80px;top:150px;font-size:116px;line-height:.98;letter-spacing:-.045em}
+.cover h1 em{font-style:normal;color:var(--mint)}
+.cover .mini{position:absolute;width:420px;height:300px;border-radius:22px;background:#fff;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.mini .bar{height:34px;background:#e7eceb;display:flex;gap:8px;align-items:center;padding-left:14px}
+.mini .bar i{width:12px;height:12px;border-radius:6px;background:#c3cbc9}
+.mini .hero{height:130px}
+.mini .rows{display:flex;gap:10px;padding:14px}
+.mini .rows div{flex:1;height:90px;border-radius:10px;background:#eef2f1}
+/* lámina de sitio */
+.browser{position:absolute;left:80px;top:190px;width:760px;height:600px;border-radius:26px;background:#fff;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.55);transform:rotate(-2deg)}
+.browser .bar{height:52px;background:#e7eceb;display:flex;align-items:center;gap:10px;padding:0 22px;font-family:'Roboto';font-size:22px;color:#6b7a77}
+.browser .bar i{width:16px;height:16px;border-radius:8px;background:#c3cbc9;display:inline-block}
+.browser .bar span{margin-left:16px;background:#fff;border-radius:999px;padding:6px 20px}
+.site{color:var(--ink);font-family:'Roboto'}
+.site .nav{display:flex;justify-content:space-between;align-items:center;padding:22px 30px;font-family:'Open Sauce One';font-weight:700;font-size:28px}
+.site .nav small{font-family:'Roboto';font-weight:500;font-size:20px;color:#6b7a77;margin-left:18px}
+.site .hero{margin:0 30px;border-radius:20px;height:200px;padding:30px;display:flex;flex-direction:column;justify-content:flex-end}
+.site .hero b{font-family:'Open Sauce One';font-size:40px;line-height:1.05;color:#fff}
+.site .hero span{margin-top:12px;display:inline-block;background:#fff;color:var(--ink);border-radius:999px;padding:8px 20px;font-size:20px;font-weight:700;width:max-content}
+.site .cards{display:flex;gap:16px;padding:22px 30px}
+.site .cards div{flex:1;border-radius:16px;background:#f2f5f4;padding:12px;font-size:19px;line-height:1.3}
+.site .cards div i{display:block;height:86px;border-radius:12px;margin-bottom:10px}
+.phone{position:absolute;right:70px;top:520px;width:300px;height:600px;border-radius:44px;background:#0b1015;padding:12px;box-shadow:0 40px 80px rgba(0,0,0,.6);transform:rotate(5deg)}
+.phone .scr{width:100%;height:100%;border-radius:34px;background:#fff;overflow:hidden;color:var(--ink);font-family:'Roboto'}
+.phone .scr .h{height:190px;padding:20px;display:flex;align-items:flex-end;font-family:'Open Sauce One';font-weight:700;font-size:28px;color:#fff;line-height:1.05}
+.phone .scr .l{margin:14px;border-radius:14px;background:#f2f5f4;height:70px}
+.phone .scr .btn{margin:14px;border-radius:999px;height:56px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:22px}
+.feat{position:absolute;left:80px;width:560px;top:880px}
+.feat h3{font-family:'Open Sauce One';font-weight:700;font-size:58px;line-height:1.02;letter-spacing:-.03em}
+.feat ul{list-style:none;margin-top:24px;display:flex;flex-direction:column;gap:14px}
+.feat li{font-size:32px;line-height:1.25;display:flex;gap:16px}
+.feat li:before{content:'';flex:none;width:18px;height:18px;margin-top:10px;border-radius:5px;background:var(--mint)}
+/* cierre */
+.end h2{position:absolute;left:80px;right:80px;top:200px;font-size:96px;line-height:1.02;letter-spacing:-.04em}
+.end h2 em{font-style:normal;color:var(--mint)}
+.end .list{position:absolute;left:80px;right:80px;top:560px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.end .list div{border:3px solid rgba(90,195,183,.45);border-radius:22px;padding:24px 26px;font-family:'Open Sauce One';font-weight:700;font-size:34px}
+.end .wa{position:absolute;left:80px;top:960px;background:var(--teal);font-family:'Open Sauce One';font-weight:700;font-size:50px;padding:24px 44px;border-radius:999px}
+.end .web{position:absolute;left:84px;top:1090px;font-size:36px;color:rgba(255,255,255,.8)}
+</style></head><body>
+
+<div class="slide cover"><div class="grid"></div>
+  <div class="k">GALERÍA DE SITIOS</div>
+  <h1>4 tiendas en línea que <em>tu negocio</em> podría tener</h1>
+  <div class="mini" style="left:60px;top:720px;transform:rotate(-6deg)"><div class="bar"><i></i><i></i><i></i></div><div class="hero" style="background:#c9653a"></div><div class="rows"><div></div><div></div><div></div></div></div>
+  <div class="mini" style="left:330px;top:780px;transform:rotate(3deg);z-index:2"><div class="bar"><i></i><i></i><i></i></div><div class="hero" style="background:var(--teal)"></div><div class="rows"><div></div><div></div><div></div></div></div>
+  <div class="mini" style="left:600px;top:700px;transform:rotate(8deg)"><div class="bar"><i></i><i></i><i></i></div><div class="hero" style="background:#3c4a8a"></div><div class="rows"><div></div><div></div><div></div></div></div>
+  <div class="foot"><img src="../assets/official/iso_blanco.png">DYNTEC</div>
+  <div class="note">Desliza → · Ejemplos ilustrativos</div>
+</div>
+
+<!-- 1 Ferretería -->
+<div class="slide"><div class="grid"></div><div class="k">01 · FERRETERÍA</div><div class="pg">1/4</div>
+  <div class="browser"><div class="bar"><i></i><i></i><i></i><span>tu-ferreteria.ejemplo</span></div>
+    <div class="site"><div class="nav">Tu Ferretería <small>Catálogo · Cotiza · Sucursal</small></div>
+      <div class="hero" style="background:linear-gradient(135deg,#c9653a,#8a3d1d)"><b>Más de 3,000 productos<br>con existencias al día</b><span>Ver catálogo</span></div>
+      <div class="cards"><div><i style="background:#e6c9b9"></i>Taladro 1/2"<br><b>$1,190</b></div><div><i style="background:#d7dad9"></i>Juego de llaves<br><b>$459</b></div><div><i style="background:#ecd6a8"></i>Pintura 4 L<br><b>$689</b></div></div></div></div>
+  <div class="phone"><div class="scr"><div class="h" style="background:#c9653a">Recoge en sucursal hoy</div><div class="l"></div><div class="l"></div><div class="btn" style="background:#c9653a">Apartar</div></div></div>
+  <div class="feat"><h3>Catálogo grande, sin perderse</h3><ul><li>Buscador por medida y marca</li><li>Existencias por sucursal</li><li>Aparta en línea, recoge hoy</li></ul></div>
+  <div class="foot"><img src="../assets/official/iso_blanco.png">DYNTEC</div></div>
+
+<!-- 2 Boutique -->
+<div class="slide"><div class="grid"></div><div class="k">02 · BOUTIQUE</div><div class="pg">2/4</div>
+  <div class="browser" style="transform:rotate(2deg)"><div class="bar"><i></i><i></i><i></i><span>tu-boutique.ejemplo</span></div>
+    <div class="site"><div class="nav">Tu Boutique <small>Nuevo · Vestidos · Accesorios</small></div>
+      <div class="hero" style="background:linear-gradient(135deg,#b56b86,#6e2f4a)"><b>Colección de temporada<br>tallas en existencia</b><span>Comprar</span></div>
+      <div class="cards"><div><i style="background:#ecc7d4"></i>Blusa lino<br><b>$549</b></div><div><i style="background:#d9d0e8"></i>Vestido midi<br><b>$899</b></div><div><i style="background:#f1dfc4"></i>Bolsa tejida<br><b>$629</b></div></div></div></div>
+  <div class="phone" style="transform:rotate(-4deg)"><div class="scr"><div class="h" style="background:#6e2f4a">Elige tu talla</div><div class="l"></div><div class="l"></div><div class="btn" style="background:#6e2f4a">Pagar con tarjeta</div></div></div>
+  <div class="feat"><h3>Que se vea como tu marca</h3><ul><li>Fotos grandes y tallas por color</li><li>Tarjeta, OXXO o SPEI</li><li>Envío o recoger en tienda</li></ul></div>
+  <div class="foot"><img src="../assets/official/iso_blanco.png">DYNTEC</div></div>
+
+<!-- 3 Cafetería -->
+<div class="slide"><div class="grid"></div><div class="k">03 · CAFETERÍA</div><div class="pg">3/4</div>
+  <div class="browser" style="transform:rotate(-1deg)"><div class="bar"><i></i><i></i><i></i><span>tu-cafeteria.ejemplo</span></div>
+    <div class="site"><div class="nav">Tu Cafetería <small>Menú · Café en grano · Pedidos</small></div>
+      <div class="hero" style="background:linear-gradient(135deg,#6b4a32,#2e1f15)"><b>Pide en línea<br>y pasa por tu café</b><span>Ordenar</span></div>
+      <div class="cards"><div><i style="background:#d8c2a8"></i>Café en grano 1 kg<br><b>$390</b></div><div><i style="background:#e9dccb"></i>Latte grande<br><b>$65</b></div><div><i style="background:#cfb59a"></i>Pan dulce<br><b>$28</b></div></div></div></div>
+  <div class="phone"><div class="scr"><div class="h" style="background:#2e1f15">Tu pedido estará listo en 10 min</div><div class="l"></div><div class="l"></div><div class="btn" style="background:var(--teal)">✓ Pagado</div></div></div>
+  <div class="feat"><h3>Pedidos para llevar, sin fila</h3><ul><li>Menú con fotos y extras</li><li>Pago antes de llegar</li><li>Aviso cuando está listo</li></ul></div>
+  <div class="foot"><img src="../assets/official/iso_blanco.png">DYNTEC</div></div>
+
+<!-- 4 Refaccionaria -->
+<div class="slide"><div class="grid"></div><div class="k">04 · REFACCIONARIA</div><div class="pg">4/4</div>
+  <div class="browser" style="transform:rotate(1.5deg)"><div class="bar"><i></i><i></i><i></i><span>tu-refaccionaria.ejemplo</span></div>
+    <div class="site"><div class="nav">Tu Refaccionaria <small>Busca por auto · Mayoreo</small></div>
+      <div class="hero" style="background:linear-gradient(135deg,#3c4a8a,#1c2450)"><b>Busca por marca, modelo<br>y año de tu auto</b><span>Buscar pieza</span></div>
+      <div class="cards"><div><i style="background:#c7cde6"></i>Balatas delanteras<br><b>$620</b></div><div><i style="background:#d7dad9"></i>Filtro de aceite<br><b>$145</b></div><div><i style="background:#dfe3ef"></i>Bujías (4)<br><b>$380</b></div></div></div></div>
+  <div class="phone" style="transform:rotate(-5deg)"><div class="scr"><div class="h" style="background:#1c2450">Precio de mayoreo para talleres</div><div class="l"></div><div class="l"></div><div class="btn" style="background:#1c2450">Facturar</div></div></div>
+  <div class="feat"><h3>La pieza correcta a la primera</h3><ul><li>Compatibilidad por vehículo</li><li>Precios para talleres</li><li>Factura al momento</li></ul></div>
+  <div class="foot"><img src="../assets/official/iso_blanco.png">DYNTEC</div></div>
+
+<div class="slide end"><div class="grid"></div><div class="k">¿Y LA TUYA?</div>
+  <h2>Tu tienda, con <em>tu</em> catálogo y <em>tus</em> reglas.</h2>
+  <div class="list"><div>Pagos en línea</div><div>Inventario conectado</div><div>Facturación</div><div>Pedidos por WhatsApp</div></div>
+  <div class="wa">Diagnóstico de 30 min sin costo</div>
+  <div class="web">WhatsApp 222 352 6054 · dyntec.com.mx</div>
+  <div class="foot"><img src="../assets/official/iso_blanco.png">DYNTEC</div></div>
+</body></html>
