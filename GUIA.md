@@ -2,6 +2,20 @@
 
 La tarea corre cada jueves y deja **lista la semana que empieza el lunes siguiente** (3 reels, 3 posts, 2 historias de apoyo programables y 1–3 historias manuales). Nunca publica: solo crea **borradores** en Metricool. El equipo de Dyntec los revisa y programa el viernes.
 
+
+## 0. Crecimiento (prioridad sobre todo lo demás)
+
+Meta: más seguidores, alcance y contactos. Antes de producir, lee `estrategia/aprendizajes.md` (reglas vigentes basadas en datos) y `estrategia/metas.md`. Si una regla de aprendizajes contradice esta guía, gana aprendizajes.
+
+Reglas base:
+- **Gancho en el cuadro 1**: texto grande (≤ 8 palabras) con promesa, dato o pregunta + movimiento desde el primer frame. Sin logo ni intro. El cierre con logo va al final y dura ≤ 1.5 s.
+- **Reels de 12 a 20 s.**
+- **80/20**: 4 de cada 5 piezas aportan valor sin vender (CTA suave: "guárdalo", "mándaselo a tu socio", "comenta X"); 1 de cada 5 es oferta.
+- **CTA de contacto medible**: "Escríbenos **REDES** al WhatsApp 222 352 6054".
+- **Reel de prueba (domingo 12:00)**: toma el reel de la semana con mejor potencial, cambia solo los primeros 2–3 s por otro gancho y súbelo como `TRIAL_REEL` (solo lo ve gente que no nos sigue).
+- **Video del equipo**: si hay archivos nuevos en `entrada/`, el más reciente es el reel principal de la semana (R9): recórtalo a 15–30 s, subtítulos palabra por palabra, gráficos de marca, música baja; muévelo a `entrada/usados/`.
+- **Registro**: al empezar cada corrida, agrega a `estrategia/registro.md` las métricas de las piezas publicadas la semana anterior (ver IDs en `estrategia/ESTRATEGA.md` §2).
+
 ## 1. Qué producir
 
 1. Abre `calendario.md` y ubica la fila cuyo lunes es el próximo lunes.
@@ -15,7 +29,7 @@ La tarea corre cada jueves y deja **lista la semana que empieza el lunes siguien
 - Mockups y capturas siempre con datos ficticios.
 - No prometer lo que no está en contrato (nada de "soporte 24/7").
 - Para financieras: hablar del sistema ("control de tu cartera"), nunca de préstamos.
-- Oferta vigente: **Diagnóstico de 30 minutos sin costo**. CTA: **WhatsApp 222 352 6054** y dyntec.com.mx.
+- Oferta vigente: **Diagnóstico de 30 minutos sin costo**. CTA de contacto: escribir **REDES** al **WhatsApp 222 352 6054** (así el CRM identifica contactos de redes); dyntec.com.mx.
 - Tono: directo, cercano, español de México, frases cortas. Mensaje central: "tu negocio, en automático"; "lo ves funcionando antes de invertir en todo".
 
 
@@ -116,7 +130,7 @@ Los reels nuevos se hacen en **Remotion** (proyecto en `remotion/`, se crea la p
 - Isotipo en 3D (Three.js con `ThreeCanvas`) para aperturas especiales, máximo una vez al mes.
 - Barras de audio (`audio-visualization`) bajo la voz en reels tipo "nota de voz".
 - Carruseles mixtos: Instagram admite videos dentro del carrusel. Alterna láminas fijas con 1 o 2 clips cortos renderizados en Remotion.
-- Prueba de ganchos: para un reel por mes, crea un segundo borrador como `TRIAL_REEL` (solo lo ven no seguidores) con otro gancho, y compara en Metricool.
+- Prueba de ganchos: cada semana un reel de prueba `TRIAL_REEL` (ver §0); la tarea mensual compara su alcance contra el original.
 - Posts: Remotion puede exportar fotogramas fijos (`renderStill`) con los mismos componentes que los reels; úsalo para carruseles con el estilo de la semana.
 
 **Audio y licencias:**
@@ -145,7 +159,8 @@ Los reels nuevos se hacen en **Remotion** (proyecto en `remotion/`, se crea la p
    - Carrusel/post: `type = "POST"`, `media` con las imágenes en orden (`isAiGenerated: true` si usa imágenes IA).
    - Historias de apoyo (mar y jue 18:00): `type = "STORY"`, sin texto, una imagen 1080×1920 que anuncie el reel del día. Las historias con encuesta, preguntas o quiz **no** van a Metricool: quedan en `publicar/` para subirlas a mano.
    - Redes: al empezar llama `getBrandSettings`. Publica en **todas las redes conectadas** de la marca: Instagram siempre; si Facebook está conectado, agrega `facebook` (REEL/POST/STORY según la pieza) y avisa en el resumen que hay que **desactivar el compartido automático Instagram → Facebook** para no duplicar; si LinkedIn está conectado, agrega `linkedin` solo en carruseles y posts (carrusel con `publishImagesAsPDF: true` y `documentTitle`).
-3. Texto de cada publicación: 1 a 3 líneas + CTA con el WhatsApp + 4 a 6 hashtags (#Puebla #PyMEs #Automatización + del tema).
+3. Texto de cada publicación: 1 a 3 líneas con valor; CTA suave en piezas de valor y CTA "REDES" solo en las de oferta (80/20); 3 a 5 hashtags mezclando locales (#Puebla #PueblaMx #EmprendedoresPuebla) y de nicho del tema.
+   - Reel de prueba del domingo: `instagramData.type = "TRIAL_REEL"`, 12:00, solo Instagram.
 4. Antes de crear, revisa con `getScheduledPosts` que no exista ya un borrador para ese día (no duplicar).
 
 ## 6. Cierre

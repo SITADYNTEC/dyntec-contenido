@@ -10,10 +10,13 @@ Plan de Metricool: **Starter** (publicación ilimitada, uso justo). Desde la sem
 | Jueves | 13:00 | Reel 2 | Metricool, borrador |
 | Viernes | 13:00 | Post 3 | Metricool, borrador |
 | Sábado | 11:00 | Reel 3 | Metricool, borrador |
+| Domingo | 12:00 | Reel de prueba (`TRIAL_REEL`): el mejor reel de la semana con otro gancho, solo para no seguidores | Metricool, borrador |
 | Mar y jue | 18:00 | Historia de apoyo (anuncia el reel del día, sin stickers) | Metricool, borrador (`type: STORY`) |
 | Lun a vie | — | Historias con encuesta, preguntas o quiz | Manual en Instagram (PNG en `publicar/`) |
 
 Formatos: códigos R1–R10 (reels) y P1–P10 (posts) definidos en `GUIA.md` §2b. Regla: **un formato no se repite en las 2 semanas anteriores** (R5 máximo una vez cada 4 semanas).
+
+Reglas de crecimiento (gancho en el cuadro 1, reels de 12–20 s, 80/20, CTA "REDES", video del equipo desde `entrada/`): `GUIA.md` §0 y `estrategia/aprendizajes.md`. Este calendario lo renueva la tarea mensual de estrategia (día 20) con base en las métricas; siempre debe cubrir al menos 6 semanas hacia adelante.
 
 Estado: `listo` = ya está en `publicar/` · `pendiente` = lo produce la tarea del jueves anterior.
 
@@ -32,5 +35,7 @@ Lun carrusel "4 sistemas que diseñamos" (listo) · Mié reel "Montaje de sistem
 | S6 · 2027-01-05 | Arranca 2027 | Quiz "¿Qué automatizar primero en 2027?" · P8 (pendiente) | Empieza el año sin Excel · R6 (pendiente) | Proceso por fases con precio fijo · P6 (pendiente) | Del papel a la app · R4 (pendiente) | Frase de arranque de año · P3 (pendiente) | "¿Qué proceso te quita más tiempo?" · R8 sin voz (pendiente) | Encuesta de propósitos del negocio |
 | S7 · 2027-01-12 | Cobranza y finanzas | Caso: financiera con agentes en campo · P10 (pendiente) | Cobranza sin señal · R2 (pendiente) | Comparativa: Excel vs. sistema de cartera · P7 (pendiente) | Cierre semanal que no se puede alterar · R10 (pendiente) | Meme: "El cobrador vs. el Excel" · P9 (pendiente) | "3 errores que te hacen perder cobranza" · R7 sin voz (pendiente) | Caja de preguntas sobre cobranza |
 | S8 · 2027-01-19 | IA aplicada | "Qué sí puede hacer la IA en tu PyME" · P2 (pendiente) | Reporte semanal escrito por IA · R5 (pendiente) | Oferta con fecha límite · P5 (pendiente) | Asistente turístico bilingüe · R1 sin voz (pendiente) | Checklist "5 tareas que la IA ya puede hacer en tu oficina" · P4 (pendiente) | Antes/después con IA · R3 (pendiente) | Quiz "¿IA o humano?" |
+| S9 · 2027-01-26 | Cuesta de enero: ahorra sin recortar | Quiz "¿Cuánto te cuesta al mes el trabajo manual?" · P8 (pendiente) | Lluvia de pendientes de fin de mes · R6 (pendiente) | "A dónde se va el tiempo de tu equipo" · P6 (pendiente) | Video del equipo si hay en `entrada/` · R9; si no, corte de caja automático · R4 (pendiente) | Oferta: diagnóstico sin costo, "te decimos qué automatizar primero" · P3 (pendiente) | "¿Qué tarea odias más?" · R8 sin voz (pendiente) | Encuesta "¿Qué tarea te quita más horas?" |
+| S10 · 2027-02-02 | Ventas y seguimiento | Caso: distribuidora que dejó de perder cotizaciones · P10 (pendiente) | POV: pediste la cotización hace 3 días · R2 (pendiente) | Meme: "El seguimiento según el vendedor vs. según el CRM" · P9 (pendiente) | "3 mensajes de seguimiento que cierran ventas" (guárdalo) · R7 (pendiente) | Carrusel "Plantillas de seguimiento por WhatsApp" (guárdalo) · P1 (pendiente) | Escena IA: el vendedor que nunca olvida · R10 sin voz (pendiente) | Caja de preguntas sobre ventas |
 
-Después de S8: repetir los temas con mejor desempeño según la analítica de Metricool (reporte mensual con `marketing:performance-report`).
+Desde S9 el calendario lo extiende y ajusta la tarea mensual de estrategia (`estrategia/ESTRATEGA.md`) con base en las métricas de Metricool.

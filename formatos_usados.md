@@ -1,6 +1,6 @@
 # Formatos usados
 
-Registro para no repetir formatos en 3 semanas seguidas.
+Registro para no repetir formatos en las 2 semanas anteriores.
 
 | Semana | Reel 1 | Reel 2 | Post 1 | Post 2 |
 |---|---|---|---|---|
