@@ -1,0 +1,89 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../brand.css">
+<!-- P4b · Checklist en carrusel: hojas de agenda con espiral sobre teal. 6 láminas 1080×1350 (.slide) -->
+<style>
+body{background:#ccc}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--teal);color:var(--ink)}
+.sheet{position:absolute;left:70px;right:70px;top:84px;bottom:124px;background:#fff;border-radius:26px;box-shadow:0 34px 70px rgba(0,0,0,.25);padding:74px 64px 40px}
+.sheet:before{content:'';position:absolute;left:50px;right:50px;top:-34px;height:78px;background:repeating-linear-gradient(90deg,var(--dark) 0 16px,transparent 16px 64px);border-radius:8px;-webkit-mask:radial-gradient(circle,#000,#000)}
+.tab{position:absolute;right:-1px;top:150px;width:72px;height:230px;background:var(--mint);border-radius:18px 0 0 18px;writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;font-family:'Open Sauce One';font-weight:700;font-size:30px;color:var(--dark)}
+h1{letter-spacing:-.05em;line-height:.96}
+h2{font-size:82px;line-height:1;letter-spacing:-.045em;max-width:800px}
+.p{font-family:'Open Sauce One';font-weight:700;font-size:34px;color:var(--teal);margin-bottom:16px}
+.lab{font-weight:700;font-size:32px;margin:30px 0 6px;color:#4a5856}
+.it{display:flex;gap:26px;align-items:center;padding:16px 0;border-bottom:3px solid #dfeae8;font-size:38px;line-height:1.2}
+.box{flex:none;width:54px;height:54px;border-radius:12px;border:5px solid var(--teal)}
+  .auto{margin-top:28px;background:var(--paper);border-left:0;border-radius:22px;padding:28px 32px;font-size:38px;line-height:1.26}
+.auto b,.first b{font-family:'Open Sauce One';display:block;color:var(--teal);font-size:32px;margin-bottom:6px}
+.first{margin-top:20px;background:var(--dark);color:#fff;border-radius:22px;padding:28px 32px;font-size:38px;line-height:1.26}
+.first b{color:var(--mint)}
+.foot{position:absolute;left:74px;right:74px;bottom:44px;display:flex;justify-content:space-between;align-items:center;color:#fff;font-family:'Open Sauce One';font-weight:700;font-size:30px}
+.foot span{display:flex;align-items:center;gap:14px}.foot img{height:44px}
+/* portada */
+.c1 .sheet{rotate:-3deg;top:150px;bottom:210px}
+.c1 h1{font-size:188px}
+.c1 h1 em{font-style:normal;color:var(--teal);font-size:330px;display:block;line-height:.88;margin-left:-12px}
+.c1 .s{margin-top:44px;font-family:'Open Sauce One';font-weight:700;font-size:74px;line-height:1.04;letter-spacing:-.04em}
+.c1 .three{position:absolute;right:30px;bottom:150px;width:300px;height:300px;border-radius:50%;background:var(--mint);color:var(--dark);display:flex;align-items:center;justify-content:center;font-family:'Open Sauce One';font-weight:700;font-size:44px;line-height:1.05;text-align:center;rotate:8deg}
+/* tabla */
+table{width:100%;border-collapse:collapse;margin-top:46px;table-layout:fixed}
+th{font-weight:700;font-size:30px;line-height:1.15;padding:0 8px 22px;vertical-align:bottom;color:#4a5856}
+th:first-child{width:300px}
+td{border-top:3px solid #dfeae8;height:156px;text-align:center}
+td:first-child{text-align:left;font-family:'Open Sauce One';font-weight:700;font-size:38px;line-height:1.08;letter-spacing:-.02em}
+td i{display:inline-block;width:74px;height:74px;border:5px solid var(--teal);border-radius:16px}
+/* salida */
+.c6{background:var(--dark);color:#fff}
+.c6 h1{position:absolute;left:80px;right:80px;top:130px;font-size:150px}
+.c6 h1 em{font-style:normal;color:var(--mint)}
+.c6 .l{position:absolute;left:80px;right:80px;top:640px}
+.c6 .l div{display:flex;gap:30px;align-items:center;font-size:50px;line-height:1.16;padding:26px 0;border-bottom:3px solid rgba(255,255,255,.16)}
+.c6 .n{flex:none;width:76px;height:76px;border-radius:18px;background:var(--teal);display:flex;align-items:center;justify-content:center}
+.c6 .n svg{width:46px}
+</style></head><body>
+
+<div class="slide c1"><div class="sheet"><h1>Planea <em>2027</em></h1><div class="s">3 procesos<br>para automatizar</div></div>
+<div class="three">Guárdalo<br>para tu<br>junta de<br>enero</div>
+<div class="foot"><span><img src="../assets/official/iso_blanco.png">DYNTEC</span><span>Desliza →</span></div></div>
+
+<div class="slide"><div class="sheet"><div class="p">Proceso 1</div><h2>Dar seguimiento a tus cotizaciones</h2>
+<div class="lab">Te urge si…</div>
+<div class="it"><span class="box"></span>Mandas la cotización y solo esperas.</div>
+<div class="it"><span class="box"></span>Cada vendedor lleva su propia lista.</div>
+<div class="it"><span class="box"></span>Nadie sabe cuántas siguen abiertas.</div>
+<div class="auto"><b>Automatizado se ve así</b>Cada mañana sabes a quién escribirle y en qué quedaron.</div>
+<div class="first"><b>Empieza esta semana</b>Junta todas las cotizaciones abiertas en una sola lista.</div></div>
+<div class="tab">Ventas</div><div class="foot"><span><img src="../assets/official/iso_blanco.png">DYNTEC</span><span>1 de 3 →</span></div></div>
+
+<div class="slide"><div class="sheet"><div class="p">Proceso 2</div><h2>Cuadrar inventario y pedidos</h2>
+<div class="lab">Te urge si…</div>
+<div class="it"><span class="box"></span>Cuentas a mano y luego lo pasas a Excel.</div>
+<div class="it"><span class="box"></span>Ves el faltante cuando ya lo pidieron.</div>
+<div class="it"><span class="box"></span>El almacén y la tienda no coinciden.</div>
+<div class="auto"><b>Automatizado se ve así</b>Cada venta descuenta existencias y el sistema te sugiere qué pedir.</div>
+<div class="first"><b>Empieza esta semana</b>Cuenta solo tus 20 productos más vendidos y anota cada diferencia.</div></div>
+<div class="tab">Almacén</div><div class="foot"><span><img src="../assets/official/iso_blanco.png">DYNTEC</span><span>2 de 3 →</span></div></div>
+
+<div class="slide"><div class="sheet"><div class="p">Proceso 3</div><h2>Cobrar y hacer<br>el corte</h2>
+<div class="lab">Te urge si…</div>
+<div class="it"><span class="box"></span>Buscas cada pago a mano en el banco.</div>
+<div class="it"><span class="box"></span>El corte depende de una sola persona.</div>
+<div class="it"><span class="box"></span>Cierras el mes sin saber quién te debe.</div>
+<div class="auto"><b>Automatizado se ve así</b>El recordatorio sale antes del vencimiento y el corte se arma solo.</div>
+<div class="first"><b>Empieza esta semana</b>Anota quién te paga, qué día y por qué medio.</div></div>
+<div class="tab">Cobranza</div><div class="foot"><span><img src="../assets/official/iso_blanco.png">DYNTEC</span><span>3 de 3 →</span></div></div>
+
+<div class="slide"><div class="sheet"><h2>¿Con cuál empiezas?</h2>
+<table><tr><th></th><th>Pasa cada semana</th><th>Depende de una persona</th><th>Un error te cuesta dinero</th></tr>
+<tr><td>Cotizaciones</td><td><i></i></td><td><i></i></td><td><i></i></td></tr>
+<tr><td>Inventario y pedidos</td><td><i></i></td><td><i></i></td><td><i></i></td></tr>
+<tr><td>Cobranza y corte</td><td><i></i></td><td><i></i></td><td><i></i></td></tr></table>
+<div class="first" style="margin-top:54px;font-size:46px"><b>Regla simple</b>El que junte más palomitas va primero. Solo uno a la vez.</div></div>
+<div class="foot"><span><img src="../assets/official/iso_blanco.png">DYNTEC</span><span>Captura y llénala</span></div></div>
+
+<div class="slide c6"><h1>Que no se quede en <em>propósito.</em></h1>
+<div class="l">
+<div><span class="n"><svg viewBox="0 0 24 24" fill="#fff"><path d="M5 2h14v20l-7-5-7 5z"/></svg></span>Guarda este carrusel</div>
+<div><span class="n"><svg viewBox="0 0 24 24" fill="#fff"><path d="M2 11 22 2l-7 20-4-8z"/></svg></span>Mándaselo a tu socio</div>
+<div><span class="n"><svg viewBox="0 0 24 24" fill="#fff"><path d="M3 3h18v14H11l-5 4v-4H3z"/></svg></span>Comenta cuál va primero: 1, 2 o 3</div></div>
+<div class="foot"><span><img src="../assets/official/iso_blanco.png">DYNTEC</span><span>dyntec.com.mx</span></div></div>
+</body></html>
