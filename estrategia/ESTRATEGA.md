@@ -21,7 +21,7 @@ Cruza cada pieza con su fila en `calendario.md` y `formatos_usados.md` (fecha �
 - Contactos por WhatsApp desde `contactos.md`; si está vacío, pídelo en el resumen.
 
 ## 4. Escribir
-- `estrategia/reportes/AAAA-MM.md` con tablas y conclusiones (mismo formato que `2026-12.md`).
+- `estrategia/reportes/AAAA-MM.md` con tablas y conclusiones (mismo formato que `2026-12.md`; el reporte base inicial es `2026-12-base.md`).
 - Reescribe `estrategia/aprendizajes.md`: hacer más, hacer menos, reglas vigentes y decisiones pendientes. Las reglas nuevas deben salir de los datos; si algo no tiene datos suficientes (menos de 3 piezas), márcalo como hipótesis.
 - `metas.md`: actualiza la columna del mes; solo sube metas si ya se cumplieron, nunca las bajes sin avisar.
 

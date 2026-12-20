@@ -12,3 +12,4 @@ Cómo se identifica un contacto de redes:
 | 2026-11-23 | sin medir | | |
 | 2026-11-30 | sin medir | | |
 | 2026-12-07 | sin medir | | |
+| 2026-12-14 | sin medir | | |

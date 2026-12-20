@@ -12,7 +12,7 @@ Reglas base:
 - **Reels de 12 a 20 s.**
 - **80/20**: 4 de cada 5 piezas aportan valor sin vender (CTA suave: "guárdalo", "mándaselo a tu socio", "comenta X"); 1 de cada 5 es oferta.
 - **CTA de contacto medible**: "Escríbenos **REDES** al WhatsApp 222 352 6054".
-- **Reel de prueba (domingo 12:00)**: toma el reel de la semana con mejor potencial, cambia solo los primeros 2–3 s por otro gancho y súbelo como `TRIAL_REEL` (solo lo ve gente que no nos sigue).
+- **Reel de prueba (domingo 10:00)**: toma el reel de la semana con mejor potencial, cambia solo los primeros 2–3 s por otro gancho y súbelo como `TRIAL_REEL` (solo lo ve gente que no nos sigue).
 - **Video del equipo**: si hay archivos nuevos en `entrada/`, el más reciente es el reel principal de la semana (R9): recórtalo a 15–30 s, subtítulos palabra por palabra, gráficos de marca, música baja; muévelo a `entrada/usados/`.
 - **Registro**: al empezar cada corrida, agrega a `estrategia/registro.md` las métricas de las piezas publicadas la semana anterior (ver IDs en `estrategia/ESTRATEGA.md` §2).
 
@@ -50,6 +50,7 @@ Ninguna semana puede parecerse a la anterior. Cada pieza del calendario trae un 
 | R8 | Quiz para comentar | Pregunta con opciones A/B/C, pausa con temporizador, "responde en comentarios". |
 | R9 | Socio a cámara | Solo si el equipo sube un video grabado; Claude lo edita con subtítulos y gráficos. |
 | R10 | Escena cinematográfica IA | 1–2 clips Veo Lite de un negocio genérico (sin marcas ni rostros reconocibles) + interfaz superpuesta. |
+| R11 | Serie #AutomatizaEsto (experimento desde ene 2027) | Un proceso automatizado en 15 s, sin voz: cuadro 1 con el dato del problema ("2 h al día haciendo cotizaciones"), 3–4 tomas de pantalla con datos ficticios (cursor, clics, resultado), contador de tiempo y cierre "Ep. N · Síguenos para el siguiente". Misma plantilla y numeración en cada episodio. |
 
 ### Formatos de post
 | Código | Formato |
@@ -154,13 +155,13 @@ Los reels nuevos se hacen en **Remotion** (proyecto en `remotion/`, se crea la p
 ## 5. Subir y crear borradores
 
 1. `git add`, commit y `git push` a `main` (repo público: Metricool toma los archivos de `https://raw.githubusercontent.com/SITADYNTEC/dyntec-contenido/main/<ruta>`).
-2. Metricool, marca `blogId 8136891`, zona `America/Mexico_City`, plan **Starter**. Para cada pieza de la semana, `createScheduledPost` con `"draft": true`, en el día y hora que marca `calendario.md` (lun post 13:00, mar reel 13:00, mié post 13:00, jue reel 13:00, vie post 13:00, sáb reel 11:00):
+2. Metricool, marca `blogId 8136891`, zona `America/Mexico_City`, plan **Starter**. Para cada pieza de la semana, `createScheduledPost` con `"draft": true`, en el día y hora que marca `calendario.md` (desde el 4 ene 2027: lun a sáb a las 10:00; historias de apoyo a las 18:00):
    - Reel: `instagramData.type = "REEL"`, `isAiGenerated: true` si lleva voz o imágenes/video IA.
    - Carrusel/post: `type = "POST"`, `media` con las imágenes en orden (`isAiGenerated: true` si usa imágenes IA).
    - Historias de apoyo (mar y jue 18:00): `type = "STORY"`, sin texto, una imagen 1080×1920 que anuncie el reel del día. Las historias con encuesta, preguntas o quiz **no** van a Metricool: quedan en `publicar/` para subirlas a mano.
    - Redes: al empezar llama `getBrandSettings`. Publica en **todas las redes conectadas** de la marca: Instagram siempre; si Facebook está conectado, agrega `facebook` (REEL/POST/STORY según la pieza) y avisa en el resumen que hay que **desactivar el compartido automático Instagram → Facebook** para no duplicar; si LinkedIn está conectado, agrega `linkedin` solo en carruseles y posts (carrusel con `publishImagesAsPDF: true` y `documentTitle`).
-3. Texto de cada publicación: 1 a 3 líneas con valor; CTA suave en piezas de valor y CTA "REDES" solo en las de oferta (80/20); 3 a 5 hashtags mezclando locales (#Puebla #PueblaMx #EmprendedoresPuebla) y de nicho del tema.
-   - Reel de prueba del domingo: `instagramData.type = "TRIAL_REEL"`, 12:00, solo Instagram.
+3. Texto de cada publicación: 1 a 3 líneas con valor; CTA suave en piezas de valor y CTA "REDES" solo en las de oferta (80/20); 4 a 6 hashtags mezclando locales (#Puebla #PueblaMx #EmprendedoresPuebla), de nicho del tema y 1–2 amplios (#InteligenciaArtificial, #TransformaciónDigital, #Emprendimiento); ver `estrategia/aprendizajes.md`.
+   - Reel de prueba del domingo: `instagramData.type = "TRIAL_REEL"`, 10:00, solo Instagram.
 4. Antes de crear, revisa con `getScheduledPosts` que no exista ya un borrador para ese día (no duplicar).
 
 ## 6. Cierre
