@@ -10,3 +10,12 @@ La tarea de cada jueves agrega una fila por cada pieza publicada la semana anter
 | 2026-12-10 | 47 mensajes sin leer / Copiloto | R6 | WhatsApp, CRM y chatbots | Sí | 15 | 27 | 0 | 0 | 62.5 % | 7.7 | n/d |
 | 2026-12-11 | Frase "Un cliente sin respuesta…" | P3 | WhatsApp, CRM y chatbots | — | 17 | 40 | 0 | 0 | — | — | 0 |
 | 2026-12-12 | Cliente escribe de noche y el bot responde | R10 | WhatsApp, CRM y chatbots | No | 18 | 35 | 0 | 0 | 73.7 % | 4.9 | n/d |
+| 2026-12-14 | "¿Tienda en línea o solo WhatsApp? 4 mitos" (carrusel) | P2 | Vender en línea | — | 24 | 69 | 0 | 0 | — | — | 0 |
+| 2026-12-15 | ¿Conoces Dyntec? (recorrido, reel extra) | R5-like | Quiénes somos | Sí | 322 | 410 | 0 | 3 | 86.8 % | 3.9 | n/d |
+| 2026-12-15 | Misma tienda, dos formas de vender ("TIENDA") | R3 | Vender en línea | Sí | 22 | 36 | 0 | 0 | 77.3 % | 3.0 | n/d |
+| 2026-12-16 | Galería de sitios (carrusel) | P1 | Vender en línea | — | 24 | 59 | 0 | 0 | — | — | 0 |
+| 2026-12-17 | 3 formas de cobrar en línea | R7 | Vender en línea | Sí | 16 | 23 | 0 | 0 | 62.5 % | 4.0 | n/d |
+| 2026-12-18 | Ficha de caso: tienda de electrónica (una lámina) | P10 | Vender en línea | — | 28 | 43 | 0 | 0 | — | — | 0 |
+| 2026-12-19 | POV: te piden factura y ya está hecha | R2 | Vender en línea | No | 27 | 49 | 0 | 0 | 75.9 % | 4.9 | n/d |
+
+Cuenta, 14–20 dic: seguidores 247 → 245 (0 ganados, 2 perdidos). Datos tomados el 24 dic de 2026.
