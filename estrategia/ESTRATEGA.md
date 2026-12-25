@@ -3,7 +3,7 @@
 Corre el día 20 de cada mes. Objetivo: que el plan se renueve solo con base en datos, para crecer en seguidores, alcance y contactos con contenido innovador y de calidad.
 
 ## 1. Leer
-`estrategia/metas.md`, `estrategia/aprendizajes.md`, el último `estrategia/reportes/*.md`, `estrategia/registro.md`, `estrategia/contactos.md`, `calendario.md`, `formatos_usados.md` y `GUIA.md`.
+`estrategia/metas.md`, `estrategia/aprendizajes.md`, el último `estrategia/reportes/*.md`, `estrategia/registro.md`, `estrategia/tiktok.md`, `estrategia/contactos.md`, `calendario.md`, `formatos_usados.md` y `GUIA.md`.
 
 ## 2. Datos de Metricool (blogId 8136891, America/Mexico_City)
 Periodo: desde el cierre del reporte anterior hasta hoy. Con `getAnalyticsDataByMetrics`:
@@ -11,7 +11,8 @@ Periodo: desde el cierre del reporte anterior hasta hoy. Con `getAnalyticsDataBy
 - **Reels uno por uno**: IGRE01 fecha, IGRE03 texto, IGRE11 alcance, IGRE23 vistas, IGRE09 interacciones, IGRE12 guardados, IGRE21 compartidos, IGRE24 tiempo prom. visto, IGRE30 abandono en 3 s.
 - **Posts uno por uno**: IGPO01 fecha, IGPO03 texto, IGPO07 tipo, IGPO14 alcance, IGPO28 vistas, IGPO12 interacciones, IGPO15 guardados, IGPO27 compartidos, IGPO29 seguidores ganados.
 - Si están conectadas, las mismas vistas para Facebook y LinkedIn (`getAnalyticsAvailableMetrics` para sus IDs).
-- `getBestTimeToPostByNetwork` (Instagram) para las 2 semanas siguientes.
+- **TikTok** (conectado el 25 dic 2026; plan y registro en `estrategia/tiktok.md`). Cuenta (conector `evolution`): TKEV07 seguidores, TKEV16 ganados, TKEV17 perdidos, TKEV09 visitas al perfil, TKEV11 alcance, TKEV12 vistas. Videos uno por uno (conector `posts`): TKPO02 fecha, TKPO05 texto, TKPO06 duración, TKPO07 vistas, TKPO11 alcance, TKPO15 tiempo promedio visto, TKPO13 % que lo vio completo, TKPO10 compartidos, TKPO23 guardados, TKPO16 % desde «Para ti», TKPO21 % desde el buscador.
+- `getBestTimeToPostByNetwork` (Instagram y TikTok) para las 2 semanas siguientes.
 Cruza cada pieza con su fila en `calendario.md` y `formatos_usados.md` (fecha → formato, tema, fondo, voz o sin voz, gancho).
 
 ## 3. Analizar
@@ -31,6 +32,7 @@ Cruza cada pieza con su fila en `calendario.md` y `formatos_usados.md` (fecha �
 - Respeta 80/20 (valor vs. oferta), el reel de prueba del domingo y el espacio para video del equipo (R9) si llegan videos a `entrada/`.
 - Considera fechas de México (Día de Reyes, San Valentín, Buen Fin, temporada de declaración anual, regreso a clases) cuando apliquen a PyMEs.
 - Si los datos de horario son claros, ajusta las horas del calendario.
+- **TikTok**: mientras dure la prueba no cambies su ritmo (2 videos por semana, `GUIA.md` §5c). En la corrida del **20 feb 2027** evalúa la prueba con los criterios de `estrategia/tiktok.md` y **propón** al equipo una de las dos salidas (contenido exclusivo para el formato que funcionó, o TikTok solo como canal de reutilización). Es un cambio de rumbo: se propone en el resumen, no se aplica. Si la cola de reels anteriores se va a acabar, rellénala con reels publicados en Instagram que hayan tenido el mejor tiempo promedio visto.
 
 ## 6. Límites
 - **No cambies** la oferta, el presupuesto de ElevenLabs, ni gastes en pauta: si los datos lo justifican, propónlo en el resumen como decisión del equipo.

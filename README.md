@@ -1,6 +1,6 @@
 # dyntec-contenido
 
-Contenido para redes sociales de Dyntec (Instagram y Facebook): plantillas de marca, scripts de render y piezas listas para publicar.
+Contenido para redes sociales de Dyntec (Instagram, Facebook y TikTok): plantillas de marca, scripts de render y piezas listas para publicar.
 
 > Repositorio **público**: Metricool toma los videos e imágenes desde sus enlaces `raw.githubusercontent.com`. Aquí solo va contenido que se va a publicar.
 
@@ -10,7 +10,7 @@ Contenido para redes sociales de Dyntec (Instagram y Facebook): plantillas de ma
 - Capturas y mockups siempre con datos ficticios.
 - Marca oficial (Manual de identidad 2024): `#009481`, `#5ac3b7`, `#121a22`; títulos en Open Sauce One Bold y textos en Roboto (`plantillas/assets/official/fonts/`); isotipo en `plantillas/assets/official/`.
 - Voz en off: ElevenLabs, voz **Pablo Rosete** (`ZpHPHPi1Mi7JR15GRhqv`), modelo `eleven_v4`.
-- Ritmo (Metricool **Starter**): **3 reels + 3 posts por semana** + 2 historias de apoyo programadas. Historias con stickers, directo en Instagram.
+- Ritmo (Metricool **Starter**): **3 reels + 3 posts por semana** + 2 historias de apoyo programadas. Historias con stickers, directo en Instagram. A TikTok solo van videos: 2 por semana (`GUIA.md` §5c).
 
 Calendario: [`calendario.md`](calendario.md) · Guía de producción: [`GUIA.md`](GUIA.md)
 
