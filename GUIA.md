@@ -1,6 +1,6 @@
 # Guía de producción semanal (para la tarea automática)
 
-La tarea corre cada jueves y deja **lista la semana que empieza el lunes siguiente** (3 reels, 3 posts, 2 historias de apoyo programables y 1–3 historias manuales). Nunca publica: solo crea **borradores** en Metricool. El equipo de Dyntec los revisa y programa el viernes.
+La tarea corre cada jueves y deja **lista la semana que empieza el lunes siguiente** (3 reels, 3 posts, 2 historias de apoyo programables y 1–3 historias manuales; además, 2 borradores de rescate para Facebook, §5b, y 2 videos para TikTok, §5c). Nunca publica: solo crea **borradores** en Metricool. El equipo de Dyntec los revisa y programa el viernes.
 
 
 ## 0. Crecimiento (prioridad sobre todo lo demás)
@@ -14,7 +14,7 @@ Reglas base:
 - **CTA de contacto medible**: "Escríbenos **REDES** al WhatsApp 222 352 6054".
 - **Reel de prueba (domingo 10:00)**: toma el reel de la semana con mejor potencial, cambia solo los primeros 2–3 s por otro gancho y súbelo como `TRIAL_REEL` (solo lo ve gente que no nos sigue).
 - **Video del equipo**: si hay archivos nuevos en `entrada/`, el más reciente es el reel principal de la semana (R9): recórtalo a 15–30 s, subtítulos palabra por palabra, gráficos de marca, música baja; muévelo a `entrada/usados/`.
-- **Registro**: al empezar cada corrida, agrega a `estrategia/registro.md` las métricas de las piezas publicadas la semana anterior (ver IDs en `estrategia/ESTRATEGA.md` §2).
+- **Registro**: al empezar cada corrida, agrega a `estrategia/registro.md` las métricas de las piezas publicadas la semana anterior (ver IDs en `estrategia/ESTRATEGA.md` §2). Los videos de TikTok se registran aparte, en `estrategia/tiktok.md` (§5c).
 
 ## 1. Qué producir
 
@@ -159,10 +159,11 @@ Los reels nuevos se hacen en **Remotion** (proyecto en `remotion/`, se crea la p
    - Reel: `instagramData.type = "REEL"`, `isAiGenerated: true` si lleva voz o imágenes/video IA.
    - Carrusel/post: `type = "POST"`, `media` con las imágenes en orden (`isAiGenerated: true` si usa imágenes IA).
    - Historias de apoyo (mar y jue 18:00): `type = "STORY"`, sin texto, una imagen 1080×1920 que anuncie el reel del día. Las historias con encuesta, preguntas o quiz **no** van a Metricool: quedan en `publicar/` para subirlas a mano.
-   - Redes: al empezar llama `getBrandSettings`. Publica en **todas las redes conectadas** de la marca: Instagram siempre; si Facebook está conectado, agrega `facebook` (REEL/POST/STORY según la pieza) y avisa en el resumen que hay que **desactivar el compartido automático Instagram → Facebook** para no duplicar; si LinkedIn está conectado, agrega `linkedin` solo en carruseles y posts (carrusel con `publishImagesAsPDF: true` y `documentTitle`).
+   - Redes: al empezar llama `getBrandSettings`. Instagram siempre; si Facebook está conectado, agrega `facebook` (REEL/POST/STORY según la pieza) y avisa en el resumen que hay que **desactivar el compartido automático Instagram → Facebook** para no duplicar; si LinkedIn está conectado, agrega `linkedin` solo en carruseles y posts (carrusel con `publishImagesAsPDF: true` y `documentTitle`).
+   - **TikTok nunca se agrega a estos borradores**, aunque esté conectado: no recibe carruseles, imágenes, historias ni el reel de prueba, y sus videos van en borradores propios con su texto (§5c).
 3. Texto de cada publicación: 1 a 3 líneas con valor; CTA suave en piezas de valor y CTA "REDES" solo en las de oferta (80/20); 4 a 6 hashtags mezclando locales (#Puebla #PueblaMx #EmprendedoresPuebla), de nicho del tema y 1–2 amplios (#InteligenciaArtificial, #TransformaciónDigital, #Emprendimiento); ver `estrategia/aprendizajes.md`.
    - Reel de prueba del domingo: `instagramData.type = "TRIAL_REEL"`, 10:00, solo Instagram.
-4. Antes de crear, revisa con `getScheduledPosts` que no exista ya un borrador **de la misma pieza** para ese día (no duplicar). Compara por pieza y red, no solo por fecha: un borrador de rescate para Facebook (§5b) no cuenta como la pieza nueva de ese día, ni al revés.
+4. Antes de crear, revisa con `getScheduledPosts` que no exista ya un borrador **de la misma pieza** para ese día (no duplicar). Compara por pieza y red, no solo por fecha: un borrador de rescate para Facebook (§5b) o un video para TikTok (§5c) no cuenta como la pieza nueva de ese día, ni al revés.
 
 ## 5b. Rescate de contenido para Facebook (desde la semana del 4 ene 2027)
 
@@ -180,8 +181,64 @@ Facebook se conectó el 24 dic 2026, así que todo lo publicado antes en Instagr
 6. Cuando la cola se quede sin piezas `pendiente`, deja de crear rescates y avísalo en el resumen. No vuelvas a empezar la cola por tu cuenta.
 7. En el resumen al equipo, lista los 2 rescates aparte de las piezas nuevas ("Solo Facebook, contenido anterior").
 
+## 5c. TikTok: solo reels (prueba de 6 semanas, del 4 ene al 14 feb 2027)
+
+TikTok (`@dyntecmx`) se conectó a Metricool el 25 dic 2026. La estrategia es intermedia: **los mismos temas y grabaciones de la semana, pero con una versión propia para TikTok**. La meta ahí es que nos descubra gente nueva; Instagram y Facebook siguen sirviendo para dar confianza y cerrar por mensaje. El plan, la cola de reels anteriores y el registro de resultados están en `estrategia/tiktok.md`.
+
+**Qué va a TikTok: solo video vertical.** Nunca carruseles, imágenes, historias ni el reel de prueba.
+
+1. **Revisa la conexión.** Si en `networksData` de `getBrandSettings` no aparece TikTok, no crees estos borradores, no muevas la cola y avísalo en el resumen con el enlace de `getConnectionsUrl`.
+2. **Dos borradores por semana, solo para TikTok** (`providers: [{"network": "tiktok"}]`, `"draft": true`, cada uno en su propio borrador, nunca junto con Instagram o Facebook):
+   - **Miércoles 18:00 · reel anterior.** Toma la primera pieza `pendiente` de la cola de `estrategia/tiktok.md`. El archivo ya está en `publicar/`: no se vuelve a renderizar.
+   - **Viernes 18:00 · versión TikTok de un reel nuevo de la semana.** Si el reel elegido es el del sábado, en TikTok sale un día antes que en Instagram; no pasa nada.
+3. **Cuál reel nuevo se adapta** (uno solo), en este orden de preferencia:
+   1. R9, video del equipo hablando a cámara (si llegó a `entrada/`).
+   2. Pantalla real funcionando con datos ficticios: R4, R11.
+   3. Antes y después: R3.
+   4. Los demás (R6, R2, R7, R8, R10, R1).
+   No elijas la pieza de oferta de la semana, salvo que sea el único reel.
+4. **Cómo es la versión TikTok** (archivo `<nombre>_tiktok.mp4`, en la misma carpeta de la semana):
+   - **Segundos 0 a 2: el problema del dueño, dicho en segunda persona**, como texto en pantalla (≤ 8 palabras) y con movimiento. Por ejemplo: «Tu restaurante pierde reservas por esto». Sin logo ni presentación.
+   - **Menos anuncio, más demostración**: si el reel tiene una pantalla del sistema, un antes y después o a alguien del equipo, eso entra antes del segundo 3.
+   - Cierre con logo de ≤ 1.5 s. Si lleva CTA de contacto, la palabra es **TIKTOK** (ver el punto 6).
+   - **Zona segura**: TikTok tapa los bordes con sus botones y el texto. Deja sin texto importante unos 200 px arriba, 480 px abajo y 160 px a la derecha (valores aproximados sobre 1080×1920).
+   - 12 a 20 s, mismo audio que el original. **El audio va dentro del archivo** (voz y pistas de `plantillas/audio/`); no se agregan canciones desde TikTok (`autoAddMusic: false`).
+   - **Sin gasto nuevo**: se vuelve a renderizar la composición de Remotion cambiando los primeros 2 a 3 s y el cierre. No generes voz, imagen, video ni música para esta versión. Si el original ya cumple todo lo anterior, usa el mismo archivo y dilo en el resumen.
+5. **Campos de `createScheduledPost`:**
+   ```json
+   "providers": [{"network": "tiktok"}],
+   "draft": true,
+   "videoCoverMilliseconds": 1000,
+   "tiktokData": {
+     "title": "Título corto del video",
+     "privacyOption": "PUBLIC_TO_EVERYONE",
+     "disableComment": false, "disableDuet": false, "disableStitch": false,
+     "autoAddMusic": false,
+     "isAigc": true,
+     "commercialContentOwnBrand": false,
+     "commercialContentThirdParty": false
+   }
+   ```
+   - `title` es obligatorio (sin él Metricool rechaza el borrador): el gancho o el nombre de la pieza en pocas palabras.
+   - `isAigc` (etiqueta de contenido generado con IA): `true` si el video lleva voz, imágenes o clips hechos con IA; `false` si solo tiene gráficos animados, pantallas o video grabado por el equipo. TikTok exige la etiqueta en contenido realista hecho con IA y también sanciona ponerla donde no hay IA, así que va por pieza, no siempre encendida.
+   - `commercialContentOwnBrand` (TikTok lo muestra como contenido promocional de tu marca): `true` si el video muestra u ofrece un producto o servicio de Dyntec (demo del CRM, «¿Conoces Dyntec?», la pieza de oferta, cualquiera con CTA de contacto); `false` en piezas de puro valor donde Dyntec solo aparece en el logo final. Si TikTok detecta promoción sin declarar, puede sacar el video de «Para ti».
+   - `videoCoverMilliseconds`: el momento en que el gancho ya se lee completo (normalmente entre 500 y 1500 ms); es la portada que se ve en el perfil.
+6. **Texto propio, no copiado de Instagram:**
+   - **Un solo párrafo, sin saltos de línea** (TikTok los quita al publicar desde Metricool).
+   - Empieza con el problema o la promesa usando **las palabras que un dueño escribiría en el buscador**: «sistema de reservas para restaurante», «control de inventario para tiendas», «CRM para WhatsApp», «cobranza en campo».
+   - Hasta unos 150 caracteres más **3 a 5 hashtags**: uno local (#Puebla), dos o tres del tema y uno amplio (#PyMEs, #Emprendedores, #NegociosMexico).
+   - Sin enlaces (en TikTok no abren) y sin «desliza». CTA suave: «síguenos para más», «comenta X», «mándaselo a tu socio».
+   - CTA de contacto solo si la pieza es de oferta: «Escríbenos **TIKTOK** al WhatsApp 222 352 6054», para distinguir estos contactos de los de Instagram y Facebook (`estrategia/contactos.md`). Excepción: si el video muestra la palabra REDES en pantalla, deja REDES también en el texto.
+7. **No dupliques**: antes de crear, revisa con `getScheduledPosts` que no exista ya un borrador o una publicación programada de esa pieza en TikTok.
+8. **Cola y registro** (`estrategia/tiktok.md`):
+   - Marca la pieza de la cola como `borrador` con su fecha. En la corrida siguiente, si se publicó, cámbiala a `publicada`; si el equipo no la programó, regrésala a `pendiente`.
+   - No pongas en la cola piezas de temporada vencida ni las que ahí aparecen como descartadas. Cuando la cola se quede sin `pendiente`, sigue solo con la versión del viernes y avísalo en el resumen.
+   - Agrega al registro de ese archivo una fila por cada video publicado en TikTok la semana anterior (`getAnalyticsDataByMetrics`, red `tiktok`, conector `posts`): TKPO02 fecha, TKPO05 texto, TKPO06 duración, TKPO07 vistas, TKPO11 alcance, TKPO15 tiempo promedio visto, TKPO13 % que lo vio completo, TKPO10 compartidos, TKPO23 guardados (vacío no significa cero), TKPO16 % desde «Para ti» y TKPO21 % desde el buscador. De la cuenta (conector `evolution`): TKEV07 seguidores, TKEV16 ganados y TKEV09 visitas al perfil.
+9. **Resumen al equipo**: lista TikTok aparte («Solo TikTok»): qué reel se adaptó y qué se le cambió, cuál salió de la cola, y en cada uno si lleva la etiqueta de IA y la de contenido promocional. Incluye siempre un **guion de 20 a 30 s para grabar a cámara** (gancho textual de los primeros 2 s, tres ideas y cierre) sobre el tema de la semana siguiente, para que el equipo lo suba a `entrada/`.
+10. **Después del 14 feb 2027**: la tarea mensual del 20 de febrero evalúa la prueba y propone al equipo cómo seguir (`estrategia/ESTRATEGA.md` §5). Mientras el equipo no decida otra cosa, se mantiene este mismo ritmo.
+
 ## 6. Cierre
 
 - Actualiza `calendario.md`: marca como `listo` lo producido.
-- Envía al equipo un resumen corto: piezas de la semana, día y hora, enlace al Planificador de Metricool, y las historias que deben subir a mano. Recuerda que hay que **programar los borradores antes del lunes**.
+- Envía al equipo un resumen corto: piezas de la semana, día y hora, enlace al Planificador de Metricool, los borradores solo para Facebook (§5b) y solo para TikTok (§5c), y las historias que deben subir a mano. Recuerda que hay que **programar los borradores antes del lunes**.
 - Si algo falla (créditos, render, Metricool), deja lo que sí quedó listo, explica qué faltó y no reintentes generaciones de voz pagadas.

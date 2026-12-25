@@ -13,9 +13,13 @@ Plan de Metricool: **Starter** (publicación ilimitada, uso justo). Desde la sem
 | Domingo | 10:00 | Reel de prueba (`TRIAL_REEL`): el mejor reel de la semana con otro gancho, solo para no seguidores | Metricool, borrador |
 | Mar y jue | 18:00 | Historia de apoyo (anuncia el reel del día, sin stickers) | Metricool, borrador (`type: STORY`) |
 | Lun y vie | 18:00 | Pieza anterior de Instagram, **solo Facebook** (cola en `estrategia/facebook_rescate.md`, ver `GUIA.md` §5b) | Metricool, borrador |
+| Miércoles | 18:00 | Reel anterior, **solo TikTok** (cola en `estrategia/tiktok.md`, ver `GUIA.md` §5c) | Metricool, borrador |
+| Viernes | 18:00 | Versión TikTok de un reel nuevo de la semana, **solo TikTok** (`GUIA.md` §5c) | Metricool, borrador |
 | Lun a vie | — | Historias con encuesta, preguntas o quiz | Manual en Instagram (PNG en `publicar/`) |
 
 **Horario desde S6 (4 ene 2027): 10:00.** Según Metricool (`getBestTimeToPostByNetwork`, 20 dic), el pico de la audiencia es a las 10:00 todos los días; las 13:00 son un valle. El segundo pico (18:00) queda para las historias de apoyo. Las piezas de fin de año que ya están listas conservan su horario.
+
+**TikTok (desde el 30 dic 2026): miércoles y viernes a las 18:00.** Metricool (`getBestTimeToPostByNetwork`, red `tiktok`, 25 dic) marca dos picos casi iguales, 10:00 y 18:00, con miércoles a viernes como los mejores días y el fin de semana como el más flojo. Son datos generales porque la cuenta se acaba de conectar; la tarea mensual los revisa cuando haya historial propio.
 
 Formatos: códigos R1–R10 (reels) y P1–P10 (posts) definidos en `GUIA.md` §2b. Regla: **un formato no se repite en las 2 semanas anteriores** (R5 máximo una vez cada 4 semanas).
 

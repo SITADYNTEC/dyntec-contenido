@@ -35,6 +35,7 @@
 - Carrusel mixto con un clip de video (S8) contra carrusel solo de imágenes.
 - Quiz en formato "nota de voz" con barras de audio (S7).
 - Publicar a las 10:00 contra las 13:00: comparar el alcance promedio de enero contra diciembre.
+- **TikTok (prueba del 4 ene al 14 feb 2027)**: 2 videos por semana, un reel anterior y una versión propia de un reel nuevo (`GUIA.md` §5c, `estrategia/tiktok.md`). Se mide retención, visitas al perfil y contactos con la palabra TIKTOK, no solo vistas. Se evalúa el 20 de febrero.
 
 ## Decisiones pendientes del equipo
 - **Pauta**: impulsar el reel de prueba ganador cada semana con $2,000–3,000 MXN al mes. Ahora hay evidencia: el único reel que salió de la burbuja tuvo 16 veces más alcance.
@@ -43,4 +44,6 @@
 - Conectar Facebook y LinkedIn en Metricool.
 - Grabar 1 video corto por semana de un socio (subirlo a `entrada/` en GitHub).
 - Poner en la bio de Instagram el enlace de WhatsApp con mensaje prellenado (ver `contactos.md`).
-- Llenar `contactos.md` cada semana (conversaciones con "REDES" o "los vi en Instagram").
+- Llenar `contactos.md` cada semana (conversaciones con "REDES", "TIKTOK" o "los vi en Instagram").
+- **Licencia de la música** (pendiente desde el 25 dic 2026): las dos pistas de `plantillas/audio/` se generaron con ElevenLabs Music en el plan Starter. Sus términos permiten publicaciones orgánicas en redes con crédito a Eleven Music, pero hablan de "uso individual" y excluyen publicidad y "trabajo corporativo", sin aclarar el caso de una empresa que publica su propio contenido. Confirmarlo con ElevenLabs antes de pautar cualquier video con esas pistas.
+- **TikTok**: grabar un video sencillo a cámara cada semana o cada dos (el guion viene en el resumen de los jueves) y fijar "¿Conoces Dyntec?" en el perfil.
