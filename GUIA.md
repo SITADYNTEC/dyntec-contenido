@@ -162,7 +162,23 @@ Los reels nuevos se hacen en **Remotion** (proyecto en `remotion/`, se crea la p
    - Redes: al empezar llama `getBrandSettings`. Publica en **todas las redes conectadas** de la marca: Instagram siempre; si Facebook está conectado, agrega `facebook` (REEL/POST/STORY según la pieza) y avisa en el resumen que hay que **desactivar el compartido automático Instagram → Facebook** para no duplicar; si LinkedIn está conectado, agrega `linkedin` solo en carruseles y posts (carrusel con `publishImagesAsPDF: true` y `documentTitle`).
 3. Texto de cada publicación: 1 a 3 líneas con valor; CTA suave en piezas de valor y CTA "REDES" solo en las de oferta (80/20); 4 a 6 hashtags mezclando locales (#Puebla #PueblaMx #EmprendedoresPuebla), de nicho del tema y 1–2 amplios (#InteligenciaArtificial, #TransformaciónDigital, #Emprendimiento); ver `estrategia/aprendizajes.md`.
    - Reel de prueba del domingo: `instagramData.type = "TRIAL_REEL"`, 10:00, solo Instagram.
-4. Antes de crear, revisa con `getScheduledPosts` que no exista ya un borrador para ese día (no duplicar).
+4. Antes de crear, revisa con `getScheduledPosts` que no exista ya un borrador **de la misma pieza** para ese día (no duplicar). Compara por pieza y red, no solo por fecha: un borrador de rescate para Facebook (§5b) no cuenta como la pieza nueva de ese día, ni al revés.
+
+## 5b. Rescate de contenido para Facebook (desde la semana del 4 ene 2027)
+
+Facebook se conectó el 24 dic 2026, así que todo lo publicado antes en Instagram nunca salió ahí. Para aprovecharlo sin saturar la página, cada corrida deja además **2 borradores solo para Facebook** con piezas anteriores.
+
+1. Abre `estrategia/facebook_rescate.md` y toma las **2 primeras piezas de la cola** con estado `pendiente`. Puedes adelantar una si su tema coincide con el de la semana; no adelantes dos.
+2. Crea cada una con `createScheduledPost`, `"draft": true`, `providers: [{"network": "facebook"}]` (sin Instagram), **lunes y viernes a las 18:00** de la semana que estás produciendo. Reel: `facebookData.type = "REEL"` con `title`; carrusel o imagen: `type = "POST"` con las imágenes en orden. Los archivos ya están en `publicar/`: no se vuelven a renderizar ni se gasta en voz, imagen o música.
+3. Texto adaptado a Facebook, no copiado de Instagram:
+   - 1 a 3 líneas con valor y **2 o 3 hashtags** (uno local, uno o dos de nicho).
+   - Sin "link en la bio", "desliza" ni "guárdalo"; usa "compártelo con tu socio", "comenta X" o "en la quinta imagen…".
+   - Las piezas de rescate cierran con **CTA suave**. La oferta de la semana sigue siendo una sola (la pieza nueva marcada en el calendario). Excepción: si la pieza rescatada es de oferta, usa "Escríbenos **REDES** al WhatsApp 222 352 6054" con el enlace https://wa.me/522223526054?text=REDES (en Facebook los enlaces del texto sí abren).
+   - Si el texto original habla de una fecha o temporada que ya pasó, reescríbelo; si la imagen o el video lo dicen, sáltate la pieza y márcala `descartada`.
+4. No rescates: piezas de temporada vencida, historias, reels de prueba, ni una pieza que ya esté en Facebook (revisa `getScheduledPosts` y la columna de estado). Tampoco pongas un rescate el mismo día que una pieza nueva del mismo tema.
+5. Actualiza `estrategia/facebook_rescate.md`: estado `borrador` con la fecha propuesta. En la corrida siguiente, llena el alcance en Facebook de lo que sí se publicó (`FBPO12` posts, `FBRE11` reels) y cambia el estado a `publicada`; si el equipo no la programó, regrésala a `pendiente`.
+6. Cuando la cola se quede sin piezas `pendiente`, deja de crear rescates y avísalo en el resumen. No vuelvas a empezar la cola por tu cuenta.
+7. En el resumen al equipo, lista los 2 rescates aparte de las piezas nuevas ("Solo Facebook, contenido anterior").
 
 ## 6. Cierre
 
