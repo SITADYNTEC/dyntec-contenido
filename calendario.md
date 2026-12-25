@@ -12,6 +12,7 @@ Plan de Metricool: **Starter** (publicación ilimitada, uso justo). Desde la sem
 | Sábado | 10:00 | Reel 3 | Metricool, borrador |
 | Domingo | 10:00 | Reel de prueba (`TRIAL_REEL`): el mejor reel de la semana con otro gancho, solo para no seguidores | Metricool, borrador |
 | Mar y jue | 18:00 | Historia de apoyo (anuncia el reel del día, sin stickers) | Metricool, borrador (`type: STORY`) |
+| Lun y vie | 18:00 | Pieza anterior de Instagram, **solo Facebook** (cola en `estrategia/facebook_rescate.md`, ver `GUIA.md` §5b) | Metricool, borrador |
 | Lun a vie | — | Historias con encuesta, preguntas o quiz | Manual en Instagram (PNG en `publicar/`) |
 
 **Horario desde S6 (4 ene 2027): 10:00.** Según Metricool (`getBestTimeToPostByNetwork`, 20 dic), el pico de la audiencia es a las 10:00 todos los días; las 13:00 son un valle. El segundo pico (18:00) queda para las historias de apoyo. Las piezas de fin de año que ya están listas conservan su horario.
