@@ -1,0 +1,240 @@
+[
+{
+"text": "Regresas",
+"startMs": 0,
+"endMs": 400,
+"timestampMs": 200,
+"confidence": 1
+},
+{
+"text": " de",
+"startMs": 440,
+"endMs": 480,
+"timestampMs": 459,
+"confidence": 1
+},
+{
+"text": " vacaciones…",
+"startMs": 560,
+"endMs": 1600,
+"timestampMs": 1080,
+"confidence": 1
+},
+{
+"text": " y",
+"startMs": 1640,
+"endMs": 1680,
+"timestampMs": 1660,
+"confidence": 1
+},
+{
+"text": " tienes",
+"startMs": 1760,
+"endMs": 2080,
+"timestampMs": 1920,
+"confidence": 1
+},
+{
+"text": " 143",
+"startMs": 2160,
+"endMs": 3200,
+"timestampMs": 2680,
+"confidence": 1
+},
+{
+"text": " WhatsApp",
+"startMs": 3360,
+"endMs": 3760,
+"timestampMs": 3559,
+"confidence": 1
+},
+{
+"text": " sin",
+"startMs": 3840,
+"endMs": 3920,
+"timestampMs": 3880,
+"confidence": 1
+},
+{
+"text": " leer.",
+"startMs": 4000,
+"endMs": 4520,
+"timestampMs": 4260,
+"confidence": 1
+},
+{
+"text": " ¿Precio?",
+"startMs": 4720,
+"endMs": 5280,
+"timestampMs": 5000,
+"confidence": 1
+},
+{
+"text": " ¿Envío?",
+"startMs": 5440,
+"endMs": 6080,
+"timestampMs": 5760,
+"confidence": 1
+},
+{
+"text": " ¿Siguen",
+"startMs": 6240,
+"endMs": 6480,
+"timestampMs": 6360,
+"confidence": 1
+},
+{
+"text": " abiertos?",
+"startMs": 6560,
+"endMs": 7240,
+"timestampMs": 6900,
+"confidence": 1
+},
+{
+"text": " Con",
+"startMs": 7547,
+"endMs": 7600,
+"timestampMs": 7573,
+"confidence": 1
+},
+{
+"text": " un",
+"startMs": 7640,
+"endMs": 7680,
+"timestampMs": 7660,
+"confidence": 1
+},
+{
+"text": " sistema,",
+"startMs": 7720,
+"endMs": 8400,
+"timestampMs": 8060,
+"confidence": 1
+},
+{
+"text": " ya",
+"startMs": 8480,
+"endMs": 8560,
+"timestampMs": 8520,
+"confidence": 1
+},
+{
+"text": " estaban",
+"startMs": 8640,
+"endMs": 8880,
+"timestampMs": 8760,
+"confidence": 1
+},
+{
+"text": " contestados",
+"startMs": 8960,
+"endMs": 9520,
+"timestampMs": 9240,
+"confidence": 1
+},
+{
+"text": " desde",
+"startMs": 9600,
+"endMs": 9760,
+"timestampMs": 9680,
+"confidence": 1
+},
+{
+"text": " el",
+"startMs": 9800,
+"endMs": 9840,
+"timestampMs": 9820,
+"confidence": 1
+},
+{
+"text": " día",
+"startMs": 9960,
+"endMs": 10080,
+"timestampMs": 10020,
+"confidence": 1
+},
+{
+"text": " dos.",
+"startMs": 10160,
+"endMs": 10800,
+"timestampMs": 10480,
+"confidence": 1
+},
+{
+"text": " Tú",
+"startMs": 10827,
+"endMs": 10880,
+"timestampMs": 10853,
+"confidence": 1
+},
+{
+"text": " solo",
+"startMs": 10960,
+"endMs": 11120,
+"timestampMs": 11040,
+"confidence": 1
+},
+{
+"text": " revisas",
+"startMs": 11200,
+"endMs": 11520,
+"timestampMs": 11360,
+"confidence": 1
+},
+{
+"text": " los",
+"startMs": 11600,
+"endMs": 11680,
+"timestampMs": 11640,
+"confidence": 1
+},
+{
+"text": " que",
+"startMs": 11720,
+"endMs": 11760,
+"timestampMs": 11740,
+"confidence": 1
+},
+{
+"text": " importan.",
+"startMs": 11960,
+"endMs": 12640,
+"timestampMs": 12300,
+"confidence": 1
+},
+{
+"text": " Guárdalo",
+"startMs": 12760,
+"endMs": 13120,
+"timestampMs": 12940,
+"confidence": 1
+},
+{
+"text": " para",
+"startMs": 13200,
+"endMs": 13280,
+"timestampMs": 13239,
+"confidence": 1
+},
+{
+"text": " tu",
+"startMs": 13360,
+"endMs": 13440,
+"timestampMs": 13399,
+"confidence": 1
+},
+{
+"text": " próximo",
+"startMs": 13480,
+"endMs": 13760,
+"timestampMs": 13620,
+"confidence": 1
+},
+{
+"text": " puente.",
+"startMs": 13840,
+"endMs": 14480,
+"timestampMs": 14160,
+"confidence": 1
+}
+]

@@ -1,0 +1,120 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../brand.css">
+<!-- P8b · Carrusel quiz "elige una opción" (Día de Reyes): portada con rosca en SVG dividida en 4 rebanadas numeradas,
+     una lámina por rebanada (respuesta) y salida. Fondo teal con confeti de ate. Primer uso: S6 (mié 6 ene 2027). 1080×1350 (.slide) -->
+<style>
+body{background:#ccc}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--teal);color:#fff;margin-bottom:20px}
+.conf{position:absolute;inset:0;background-image:
+  radial-gradient(circle at 12% 18%,rgba(255,255,255,.12) 0 6px,transparent 7px),
+  radial-gradient(circle at 82% 12%,rgba(242,184,75,.5) 0 8px,transparent 9px),
+  radial-gradient(circle at 90% 70%,rgba(228,106,94,.45) 0 7px,transparent 8px),
+  radial-gradient(circle at 8% 82%,rgba(242,184,75,.45) 0 6px,transparent 7px),
+  radial-gradient(circle at 60% 92%,rgba(255,255,255,.14) 0 9px,transparent 10px)}
+.tag{position:absolute;left:80px;top:60px;font-family:'Roboto';font-weight:700;font-size:26px;letter-spacing:.3em;color:rgba(255,255,255,.8)}
+.cover h1{position:absolute;left:80px;right:80px;top:110px;font-size:118px;line-height:.95;letter-spacing:-.05em}
+.cover p{position:absolute;left:80px;right:120px;top:370px;font-size:40px;line-height:1.3}
+.cover p b{color:var(--dark)}
+.cover svg{position:absolute;left:140px;top:500px}
+.cover .swipe{position:absolute;left:0;right:0;bottom:56px;text-align:center;font-family:'Open Sauce One';font-weight:700;font-size:40px}
+.cover .swipe span{background:var(--dark);padding:14px 30px;border-radius:999px}
+/* respuesta */
+.ans .num{position:absolute;right:60px;top:20px;font-family:'Open Sauce One';font-weight:700;font-size:420px;line-height:1;color:rgba(255,255,255,.12);letter-spacing:-.06em}
+.ans .k{position:absolute;left:80px;top:130px;display:flex;align-items:center;gap:20px;font-family:'Open Sauce One';font-weight:700;font-size:40px}
+.ans .k .chip2{background:var(--dark);border-radius:999px;padding:10px 26px}
+.ans h2{position:absolute;left:80px;right:90px;top:300px;font-size:96px;line-height:.98;letter-spacing:-.045em}
+.ans .card{position:absolute;left:80px;right:80px;top:640px;padding:42px 46px;border-radius:30px}
+.ans .card .l{font-family:'Roboto';font-weight:700;font-size:24px;letter-spacing:.2em;color:var(--teal)}
+.ans .card p{font-size:38px;line-height:1.35;margin-top:12px}
+.ans .card .sig{margin-top:26px;padding-top:24px;border-top:3px dashed #d5e6e3;font-size:32px;color:#4a5559;line-height:1.35}
+.ans .card .sig b{color:var(--ink)}
+.ans .foot{position:absolute;left:80px;bottom:60px;font-family:'Roboto';font-weight:700;font-size:28px;color:rgba(255,255,255,.85)}
+.ans.dk{background:var(--dark)} .ans.dk .k .chip2{background:var(--teal)}
+/* salida */
+.out{background:#F4FAF9;color:var(--ink)}
+.out h2{position:absolute;left:80px;right:80px;top:150px;font-size:104px;line-height:.98;letter-spacing:-.05em}
+.out h2 em{font-style:normal;color:var(--teal)}
+.out .opts{position:absolute;left:80px;right:80px;top:470px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.out .opts div{background:#fff;border:3px solid var(--dark);border-radius:22px;padding:22px 26px;font-family:'Open Sauce One';font-weight:700;font-size:36px;box-shadow:8px 8px 0 var(--teal)}
+.out .opts b{color:var(--teal);margin-right:10px}
+.out p{position:absolute;left:80px;right:100px;top:800px;font-size:38px;line-height:1.4;color:#33403f}
+.out .bottom{position:absolute;left:80px;right:80px;bottom:70px;display:flex;justify-content:space-between;align-items:flex-end;font-size:30px;color:#4a5559}
+.out .bottom img{height:110px}
+</style></head><body>
+
+<!-- rosca reutilizable -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="nino" viewBox="0 0 40 60"><circle cx="20" cy="12" r="10" fill="#fff"/><path d="M6 58c0-20 4-34 14-34s14 14 14 34z" fill="#fff"/></symbol>
+  </defs>
+</svg>
+
+<div class="slide cover"><div class="conf"></div>
+  <div class="tag">DÍA DE REYES · QUIZ</div>
+  <h1>Parte la rosca 👑</h1>
+  <p>Elige una rebanada: <b>1, 2, 3 o 4.</b> El muñequito que te toque es el proceso que automatizas en 2027.</p>
+  <svg width="800" height="680" viewBox="0 0 800 680">
+    <defs><linearGradient id="pan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b45a"/><stop offset="1" stop-color="#c97b2c"/></linearGradient></defs>
+    <ellipse cx="400" cy="360" rx="380" ry="300" fill="rgba(18,26,34,.25)"/>
+    <ellipse cx="400" cy="340" rx="370" ry="290" fill="url(#pan)" stroke="#8a4f1c" stroke-width="6"/>
+    <ellipse cx="400" cy="340" rx="190" ry="140" fill="var(--teal)" stroke="#8a4f1c" stroke-width="6"/>
+    <!-- ate -->
+    <g stroke-width="26" stroke-linecap="round" fill="none">
+      <path d="M150 170 Q210 120 270 130" stroke="#e46a5e"/><path d="M560 120 Q620 130 660 175" stroke="#7cc36b"/>
+      <path d="M690 360 Q690 430 650 480" stroke="#f6d34a"/><path d="M520 610 Q450 630 380 630" stroke="#e46a5e"/>
+      <path d="M180 560 Q130 510 115 440" stroke="#7cc36b"/><path d="M100 300 Q110 250 130 220" stroke="#f6d34a"/>
+    </g>
+    <!-- azúcar -->
+    <g fill="#fff8e6" opacity=".9"><circle cx="330" cy="105" r="9"/><circle cx="470" cy="95" r="8"/><circle cx="700" cy="270" r="9"/><circle cx="610" cy="560" r="8"/><circle cx="250" cy="610" r="9"/><circle cx="95" cy="380" r="8"/></g>
+    <!-- cortes en 4 -->
+    <g stroke="#121a22" stroke-width="10" stroke-dasharray="20 14"><line x1="400" y1="40" x2="400" y2="210"/><line x1="400" y1="470" x2="400" y2="640"/><line x1="20" y1="340" x2="215" y2="340"/><line x1="585" y1="340" x2="780" y2="340"/></g>
+    <!-- números -->
+    <g font-family="Open Sauce One" font-weight="700" font-size="84" fill="#121a22" text-anchor="middle">
+      <circle cx="250" cy="200" r="64" fill="#fff"/><text x="250" y="230">1</text>
+      <circle cx="550" cy="200" r="64" fill="#fff"/><text x="550" y="230">2</text>
+      <circle cx="550" cy="480" r="64" fill="#fff"/><text x="550" y="510">3</text>
+      <circle cx="250" cy="480" r="64" fill="#fff"/><text x="250" y="510">4</text>
+    </g>
+  </svg>
+  <div class="swipe"><span>Desliza para ver qué te tocó ➜</span></div>
+</div>
+
+<div class="slide ans dk"><div class="conf"></div><div class="num">1</div>
+  <div class="k"><span class="chip2">Rebanada 1</span><svg width="40" height="60"><use href="#nino"/></svg></div>
+  <h2>WhatsApp que contesta solo</h2>
+  <div class="card"><div class="l">EL PROCESO</div><p>Precio, horario y envío se responden al instante. Tú entras solo a cerrar la venta.</p>
+    <div class="sig"><b>Te tocó bien si…</b> en vacaciones regresaste a más de 100 chats sin leer.</div></div>
+  <div class="foot">¿Te tocó esta? Coméntalo con un 1.</div>
+</div>
+
+<div class="slide ans"><div class="conf"></div><div class="num">2</div>
+  <div class="k"><span class="chip2">Rebanada 2</span><svg width="40" height="60"><use href="#nino"/></svg></div>
+  <h2>Cobranza con recordatorios</h2>
+  <div class="card"><div class="l">EL PROCESO</div><p>Avisos de pago que salen solos antes de la fecha y un tablero de quién ya pagó.</p>
+    <div class="sig"><b>Te tocó bien si…</b> cada fin de mes persigues pagos por mensaje, uno por uno.</div></div>
+  <div class="foot">¿Te tocó esta? Coméntalo con un 2.</div>
+</div>
+
+<div class="slide ans dk"><div class="conf"></div><div class="num">3</div>
+  <div class="k"><span class="chip2">Rebanada 3</span><svg width="40" height="60"><use href="#nino"/></svg></div>
+  <h2>Inventario que avisa</h2>
+  <div class="card"><div class="l">EL PROCESO</div><p>Existencias al día en cada venta y una alerta antes de que se acabe lo que más se vende.</p>
+    <div class="sig"><b>Te tocó bien si…</b> te enteras de que no hay producto cuando el cliente ya lo pidió.</div></div>
+  <div class="foot">¿Te tocó esta? Coméntalo con un 3.</div>
+</div>
+
+<div class="slide ans"><div class="conf"></div><div class="num">4</div>
+  <div class="k"><span class="chip2">Rebanada 4</span><svg width="40" height="60"><use href="#nino"/></svg></div>
+  <h2>Cotizaciones en segundos</h2>
+  <div class="card"><div class="l">EL PROCESO</div><p>Eliges cliente y productos del catálogo, sale el PDF con total y se envía por WhatsApp.</p>
+    <div class="sig"><b>Te tocó bien si…</b> armar una cotización te quita más de una hora en Excel.</div></div>
+  <div class="foot">¿Te tocó esta? Coméntalo con un 4.</div>
+</div>
+
+<div class="slide out">
+  <div class="tag" style="color:var(--teal)">TU TURNO</div>
+  <h2>¿Qué muñequito <em>te tocó?</em></h2>
+  <div class="opts"><div><b>1</b>WhatsApp</div><div><b>2</b>Cobranza</div><div><b>3</b>Inventario</div><div><b>4</b>Cotizaciones</div></div>
+  <p>Coméntalo con su número. Y mándaselo a tu socio: el que saque el muñequito invita los tamales el 2 de febrero.</p>
+  <div class="bottom"><span>Guárdalo para planear tu 2027.</span><img src="../assets/official/imago_color.png"></div>
+</div>
+</body></html>

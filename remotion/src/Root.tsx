@@ -10,6 +10,9 @@ import { ReelTienda, TIENDA_DURATION } from "./ReelTienda";
 import { ReelCobros, COBROS_DURATION } from "./ReelCobros";
 import { ReelFactura, FACTURA_DURATION } from "./ReelFactura";
 import { ReelCierre, CIERRE_DURATION } from "./ReelCierre";
+import { ReelVacaciones, VACACIONES_DURATION } from "./ReelVacaciones";
+import { ReelLunes, LUNES_DURATION } from "./ReelLunes";
+import { ReelCotizacion, COTIZACION_DURATION } from "./ReelCotizacion";
 import "./brand";
 
 export const RemotionRoot: React.FC = () => {
@@ -26,6 +29,11 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="S5-R7-Cobros" component={ReelCobros} durationInFrames={COBROS_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="S5-R2-Factura" component={ReelFactura} durationInFrames={FACTURA_DURATION} fps={30} width={1080} height={1920} />
       <Composition id="FA-R1-Cierre" component={ReelCierre} durationInFrames={CIERRE_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="S6-R6-Vacaciones" component={ReelVacaciones} durationInFrames={VACACIONES_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="S6-R10-Lunes" component={ReelLunes} durationInFrames={LUNES_DURATION} fps={30} width={1080} height={1920} />
+      <Composition id="S6-R11-Cotizacion" component={ReelCotizacion} durationInFrames={COTIZACION_DURATION} fps={30} width={1080} height={1920} defaultProps={{ variant: "ig" as const }} />
+      <Composition id="S6-R11-Cotizacion-Trial" component={ReelCotizacion} durationInFrames={COTIZACION_DURATION} fps={30} width={1080} height={1920} defaultProps={{ variant: "trial" as const }} />
+      <Composition id="S6-R11-Cotizacion-TikTok" component={ReelCotizacion} durationInFrames={COTIZACION_DURATION} fps={30} width={1080} height={1920} defaultProps={{ variant: "tiktok" as const }} />
     </>
   );
 };

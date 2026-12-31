@@ -41,8 +41,8 @@ El orden pone primero la presentación de la empresa y después los reels que m�
 
 | # | Reel | Archivo | Duración | Prom. visto en Instagram | IA (`isAigc`) | Promocional | Estado | Fecha en TikTok |
 |---|---|---|---|---|---|---|---|---|
-| 1 | "¿Conoces Dyntec?" (recorrido; 322 de alcance y 3 compartidos) | `publicar/2026-12-14_semana5/reel_lun_recorrido.mp4` | 34 s | 3.9 s | sí (voz) | sí, CTA TIKTOK | borrador | Mié 30 dic 2026, 18:00 |
-| 2 | "¿Tu negocio todavía corre en Excel, papel y WhatsApp?" (montaje de sistemas) | `publicar/2026-11-16_semana1/reel1_final.mp4` | 29 s | 17.3 s | sí (voz) | sí | pendiente | |
+| 1 | "¿Conoces Dyntec?" (recorrido; 322 de alcance y 3 compartidos) | `publicar/2026-12-14_semana5/reel_lun_recorrido.mp4` | 34 s | 3.9 s | sí (voz) | sí, CTA TIKTOK | publicada | Mié 30 dic 2026, 18:00 (salió 00:04 del 31 dic) |
+| 2 | "¿Tu negocio todavía corre en Excel, papel y WhatsApp?" (montaje de sistemas) | `publicar/2026-11-16_semana1/reel1_final.mp4` | 29 s | 17.3 s | sí (voz) | sí | borrador | Mié 6 ene 2027, 18:00 |
 | 3 | "3 señales de que tu restaurante necesita un sistema" | `publicar/2026-11-23_semana2/reel_sab_3_senales.mp4` | 26 s | 14.8 s | no | no | pendiente | |
 | 4 | "47 mensajes sin leer": el Copiloto redacta la respuesta | `publicar/2026-12-07_semana4/reel_jue_copiloto.mp4` | 26 s | 7.7 s | sí (voz) | sí (demo del CRM) | pendiente | |
 | 5 | "Un lunes con Excel vs. un lunes con sistema" | `publicar/2026-11-23_semana2/reel3_final.mp4` | 24 s | 7.2 s | sí (voz) | no | pendiente | |
@@ -61,6 +61,8 @@ La tarea de cada jueves agrega una fila por cada video publicado en TikTok la se
 
 | Fecha | Video | Formato | Origen (cola / versión nueva) | Duración (s) | Vistas | Alcance | Prom. visto (s) | % visto completo | Compartidos | Guardados | % desde «Para ti» | % desde buscador |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-31 00:04 | "¿Conoces Dyntec?" (recorrido) | R5-like | cola #1 | 34 | 83 | 0 (Metricool aún no lo reporta) | 2 | 0 % | 0 | 0 | 99 % | 0 % |
 
 | Semana (lunes) | Seguidores | Ganados | Visitas al perfil | Contactos con TIKTOK |
 |---|---|---|---|---|
+| 2026-12-28 (datos al 30 dic) | 7 | 1 (27 dic) | 4 | sin dato (equipo) |

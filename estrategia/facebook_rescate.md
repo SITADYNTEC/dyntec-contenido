@@ -8,10 +8,10 @@ Estados: `pendiente` · `borrador` (creado en Metricool, falta que el equipo lo 
 
 | Fecha en Facebook | Pieza | Archivos | Alcance en Instagram | Estado | Alcance en Facebook |
 |---|---|---|---|---|---|
-| Lun 28 dic 2026, 10:00 | Reel "¿Conoces Dyntec?" (oferta, CTA REDES) | `publicar/2026-12-14_semana5/reel_lun_recorrido.mp4` | 322 | borrador | |
-| Mar 29 dic 2026, 10:00 | Carrusel "Planea 2027" | `publicar/2026-12-21_fin_de_anio/post1_planea2027_1..6.png` | 20 | borrador | |
-| Jue 31 dic 2026, 10:00 | Reel "Esto NO pasa a 2027" | `publicar/2026-12-21_fin_de_anio/reel_jue_cierre_2026.mp4` | sin dato | borrador | |
-| Sáb 2 ene 2027, 10:00 | Carrusel caso: gimnasio boutique | `publicar/2026-11-23_semana2/post2_caso_gimnasio_1..3.png` | 69 | borrador | |
+| Lun 28 dic 2026, 10:00 | Reel "¿Conoces Dyntec?" (oferta, CTA REDES) | `publicar/2026-12-14_semana5/reel_lun_recorrido.mp4` | 322 | publicada | 0 |
+| Mar 29 dic 2026, 10:00 | Carrusel "Planea 2027" | `publicar/2026-12-21_fin_de_anio/post1_planea2027_1..6.png` | 20 | publicada | 6 |
+| Jue 31 dic 2026, 10:00 | Reel "Esto NO pasa a 2027" | `publicar/2026-12-21_fin_de_anio/reel_jue_cierre_2026.mp4` | 17 | publicada | sin dato aún |
+| Sáb 2 ene 2027, 10:00 | Carrusel caso: gimnasio boutique | `publicar/2026-11-23_semana2/post2_caso_gimnasio_1..3.png` | 69 | programada (sale el 2 ene) | |
 
 ## Cola (en este orden, 2 por semana desde el 4 ene 2027)
 
@@ -19,8 +19,8 @@ El orden alterna carrusel y reel y pone primero lo que tuvo más alcance en Inst
 
 | # | Pieza | Archivos | Publicada en Instagram | Alcance en Instagram | Estado | Fecha en Facebook | Alcance en Facebook |
 |---|---|---|---|---|---|---|---|
-| 1 | Carrusel "5 fugas de dinero en un restaurante o club" | `publicar/2026-11-23_semana2/post1_1..7.png` | 23 nov | 65 | pendiente | | |
-| 2 | Reel "¿Tu negocio todavía corre en Excel, papel y WhatsApp?" (montaje de sistemas) | `publicar/2026-11-16_semana1/reel1_final.mp4` | 18 nov | 37 | pendiente | | |
+| 1 | Carrusel "5 fugas de dinero en un restaurante o club" | `publicar/2026-11-23_semana2/post1_1..7.png` | 23 nov | 65 | borrador | Lun 4 ene 2027, 18:00 | |
+| 2 | Reel "¿Tu negocio todavía corre en Excel, papel y WhatsApp?" (montaje de sistemas) | `publicar/2026-11-16_semana1/reel1_final.mp4` | 18 nov | 37 | borrador | Vie 8 ene 2027, 18:00 | |
 | 3 | Carrusel meme "Hoy sí contesto todos los WhatsApp" | `publicar/2026-12-07_semana4/post1_meme_whatsapp_1..2.png` | 7 dic | 56 | pendiente | | |
 | 4 | Reel "POV: te piden factura y ya está hecha" | `publicar/2026-12-14_semana5/reel_sab_factura.mp4` | 19 dic | 27 | pendiente | | |
 | 5 | Carrusel quiz "¿Cuánto inventario estás perdiendo?" | `publicar/2026-11-30_semana3/post3_quiz_inventario_1..8.png` | 4 dic | 30 | pendiente | | |
@@ -33,6 +33,8 @@ El orden alterna carrusel y reel y pone primero lo que tuvo más alcance en Inst
 | 12 | Reel "Pedido sugerido vs. Excel" | `publicar/2026-11-30_semana3/reel_mar_pedido_sugerido.mp4` | 1 dic | 18 | pendiente | | |
 
 Con 2 por semana, la cola alcanza para 6 semanas (del 4 ene al 14 feb de 2027).
+
+Nota (31 dic): el equipo también publicó en Facebook, el 28 dic a las 10:15, la imagen del blog "La IA ya hace tareas completas" (13 de alcance); no estaba en la cola.
 
 ## Fuera de la cola
 

@@ -1,0 +1,73 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../brand.css">
+<!-- P9b · Meme propio en 2 paneles (recraft) en carrusel de 3: meme asimétrico con cinta adhesiva → "propósito vs. proceso" → salida.
+     Fondo claro con renglones de libreta. Primer uso: S6 (lun 4 ene 2027). El texto siempre lo pone la plantilla. 1080×1350 (.slide) -->
+<style>
+body{background:#ccc}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F4FAF9;color:var(--ink);margin-bottom:20px;
+  background-image:repeating-linear-gradient(180deg,transparent 0 62px,rgba(0,148,129,.10) 62px 64px)}
+.slide:before{content:"";position:absolute;left:96px;top:0;bottom:0;width:3px;background:rgba(228,106,94,.35)}
+.tag{position:absolute;left:130px;top:52px;font-family:'Roboto';font-weight:700;font-size:26px;letter-spacing:.3em;color:var(--teal)}
+/* 1 · meme */
+.m h1{position:absolute;left:130px;right:60px;top:100px;font-size:70px;line-height:1;letter-spacing:-.04em}
+.m h1 em{font-style:normal;color:#e46a5e}
+.pan{position:absolute;background:#fff;padding:16px 16px 70px;box-shadow:0 18px 40px rgba(18,26,34,.16)}
+.pan img{display:block;width:100%;height:100%;object-fit:cover;border:3px solid var(--dark)}
+.pan .lab{position:absolute;left:22px;right:22px;bottom:14px;font-family:'Open Sauce One';font-weight:700;font-size:34px;letter-spacing:-.01em}
+.pan .lab small{font-family:'Roboto';font-weight:500;color:#4a5559;font-size:28px;margin-left:8px}
+.tape{position:absolute;width:150px;height:44px;background:rgba(90,195,183,.55);top:-18px;left:50%;margin-left:-75px;transform:rotate(-4deg)}
+.p1{left:130px;top:280px;width:700px;height:470px;transform:rotate(-2.2deg)}
+.p2{left:250px;top:770px;width:760px;height:500px;transform:rotate(1.6deg)}
+.p1 img,.p2 img{height:calc(100% - 0px)}
+.badge{position:absolute;right:44px;top:700px;z-index:3;background:#e46a5e;color:#fff;font-family:'Open Sauce One';font-weight:700;font-size:44px;padding:14px 28px;border-radius:999px;transform:rotate(6deg);box-shadow:0 10px 0 var(--dark)}
+.swipe{position:absolute;left:130px;bottom:38px;font-family:'Roboto';font-weight:700;font-size:28px;color:var(--teal)}
+/* 2 · propósito vs proceso */
+.v h2{position:absolute;left:130px;right:70px;top:110px;font-size:80px;line-height:1;letter-spacing:-.04em}
+.v h2 em{font-style:normal;color:var(--teal)}
+.v p.sub{position:absolute;left:130px;right:80px;top:400px;font-size:36px;line-height:1.35;color:#4a5559}
+.rows{position:absolute;left:130px;right:60px;top:560px;display:flex;flex-direction:column;gap:30px}
+.row{display:grid;grid-template-columns:1fr 70px 1.25fr;align-items:center}
+.row .a{font-size:34px;color:#7b8a8f;text-decoration:line-through;text-decoration-color:#e46a5e;text-decoration-thickness:4px;line-height:1.2}
+.row .ar{font-family:'Open Sauce One';font-weight:700;font-size:48px;color:var(--teal);text-align:center}
+.row .b{background:#fff;border:3px solid var(--dark);border-radius:20px;padding:22px 24px;font-family:'Open Sauce One';font-weight:700;font-size:34px;line-height:1.15;box-shadow:8px 8px 0 var(--teal)}
+.row .b small{display:block;font-family:'Roboto';font-weight:400;font-size:26px;color:#4a5559;margin-top:6px}
+.v .k{position:absolute;left:130px;top:1180px;font-family:'Roboto';font-weight:700;font-size:26px;letter-spacing:.22em;color:#7b8a8f}
+/* 3 · salida */
+.o{background:var(--dark);background-image:none;color:#fff}
+.o:before{display:none}
+.o .tag{color:var(--mint)}
+.o h2{position:absolute;left:90px;right:90px;top:150px;font-size:110px;line-height:.98;letter-spacing:-.05em}
+.o h2 em{font-style:normal;color:var(--mint)}
+.o .card2{position:absolute;left:90px;right:90px;top:620px;background:var(--teal);border-radius:30px;padding:40px 44px;font-size:40px;line-height:1.35}
+.o .card2 b{font-family:'Open Sauce One'}
+.o .bottom{position:absolute;left:90px;right:90px;bottom:80px;display:flex;justify-content:space-between;align-items:flex-end;font-size:30px;color:rgba(255,255,255,.75)}
+.o .bottom img{height:110px}
+</style></head><body>
+
+<div class="slide m">
+  <div class="tag">#ARRANCA2027</div>
+  <h1>Mis propósitos 2027 vs. <em>mi negocio el 2 de enero</em></h1>
+  <div class="pan p1"><div class="tape"></div><img src="../../publicar/2027-01-04_semana6/ia/p9_panel1.png"><div class="lab">1 de enero <small>«Este año sí me organizo»</small></div></div>
+  <div class="pan p2"><div class="tape"></div><img src="../../publicar/2027-01-04_semana6/ia/p9_panel2.png"><div class="lab">2 de enero <small>…</small></div></div>
+  <div class="badge">143 sin leer</div>
+  <div class="swipe">Desliza ➜</div>
+</div>
+
+<div class="slide v">
+  <div class="tag">LA SALIDA</div>
+  <h2>Los propósitos se olvidan. <em>Los procesos, no.</em></h2>
+  <p class="sub">Cambia cada propósito por algo que pase solo, aunque tú tengas un mal día.</p>
+  <div class="rows">
+    <div class="row"><div class="a">«Este año contesto rápido»</div><div class="ar">➜</div><div class="b">Respuestas automáticas en WhatsApp<small>Precio, horario y envío, al instante</small></div></div>
+    <div class="row"><div class="a">«Este año cobro a tiempo»</div><div class="ar">➜</div><div class="b">Recordatorios de pago<small>Salen solos antes de la fecha</small></div></div>
+    <div class="row"><div class="a">«Este año no pierdo ventas»</div><div class="ar">➜</div><div class="b">Seguimiento a cotizaciones<small>Te avisa quién no ha respondido</small></div></div>
+  </div>
+  <div class="k">GUÁRDALO PARA TU PRIMERA JUNTA DEL AÑO</div>
+</div>
+
+<div class="slide o">
+  <div class="tag">TU TURNO</div>
+  <h2>Cambia 1 propósito por <em>1 proceso.</em></h2>
+  <div class="card2"><b>¿Cuál va primero en tu negocio?</b><br>Coméntalo: contestar, cobrar o dar seguimiento. Y mándaselo a tu socio para que lo elijan juntos.</div>
+  <div class="bottom"><span>Tu negocio, en automático.</span><img src="../assets/official/imago_blanco.png"></div>
+</div>
+</body></html>

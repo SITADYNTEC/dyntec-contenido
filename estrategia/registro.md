@@ -17,5 +17,10 @@ La tarea de cada jueves agrega una fila por cada pieza publicada la semana anter
 | 2026-12-17 | 3 formas de cobrar en línea | R7 | Vender en línea | Sí | 16 | 23 | 0 | 0 | 62.5 % | 4.0 | n/d |
 | 2026-12-18 | Ficha de caso: tienda de electrónica (una lámina) | P10 | Vender en línea | — | 28 | 43 | 0 | 0 | — | — | 0 |
 | 2026-12-19 | POV: te piden factura y ya está hecha | R2 | Vender en línea | No | 27 | 49 | 0 | 0 | 75.9 % | 4.9 | n/d |
+| 2026-12-21 | "Planea 2027: 3 procesos" (carrusel 6 láminas, 13:00) | P4 | Intensidad baja | — | 21 | 64 | 0 | 0 | — | — | 0 |
+| 2026-12-24 | "Esto NO pasa a 2027" (13:00) | R1 | Intensidad baja | No | 17 | 27 | 0 | 0 | 81.3 % | 3.2 | n/d |
+| 2026-12-28 | Blog "La IA ya hace tareas completas" (imagen, fuera de calendario) | — | IA | — | 19 | 46 | 0 | 0 | — | — | 0 |
 
 Cuenta, 14–20 dic: seguidores 247 → 245 (0 ganados, 2 perdidos). Datos tomados el 24 dic de 2026.
+
+Cuenta, 21–30 dic: seguidores 245 → 246 (1 ganado el 25 dic, 0 perdidos). Facebook (rescates): carrusel del blog 13 de alcance (28 dic), carrusel "Planea 2027" 6 (29 dic), reel "¿Conoces Dyntec?" 0 (28 dic); el reel del 31 dic aún sin datos. Datos tomados el 31 dic de 2026.
